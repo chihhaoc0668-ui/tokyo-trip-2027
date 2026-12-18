@@ -1508,6 +1508,26 @@ function chacha20(key, nonce, data) {
 
   // Countdown + day filters, run once the content is on the page.
   function initPage() {
+    // Daily picks entry (added by 小豬 Muse, 2026-12-18): link card shown after unlock.
+    if (!document.getElementById('picks-entry')) {
+      var card = document.createElement('a');
+      card.id = 'picks-entry';
+      card.href = 'picks.html';
+      card.style.cssText = 'display:block;margin:18px 0 4px;padding:16px 20px;border-radius:16px;' +
+        'background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);' +
+        'text-decoration:none;color:var(--ink)';
+      card.innerHTML = '<span style="display:block;font-size:.78rem;font-weight:700;' +
+        'letter-spacing:.18em;color:var(--vermilion)">每日收集 · FACEBOOK × THREADS</span>' +
+        '<span style="display:block;font-family:\'Noto Serif TC\',serif;font-weight:900;' +
+        'font-size:1.25rem;margin:2px 0">東京好吃、好玩、活動 →</span>' +
+        '<span style="display:block;color:var(--muted);font-size:.94rem">' +
+        '每晚更新東京及周邊一日遊的新發現，先收藏候選，確認後再排進行程。</span>';
+      var facts = document.querySelector('.facts');
+      var wrap = document.querySelector('.wrap');
+      if (facts && facts.parentNode) facts.parentNode.insertBefore(card, facts.nextSibling);
+      else if (wrap) wrap.insertBefore(card, wrap.firstChild);
+    }
+
     var el = document.getElementById('countdown');
     if (el) {
       var depart = new Date(2027, 0, 19);
