@@ -1528,6 +1528,24 @@ function chacha20(key, nonce, data) {
       else if (wrap) wrap.insertBefore(card, wrap.firstChild);
     }
 
+    // Daily buys entry (added by 小豬 Muse, 2026-12-20): separate shopping page.
+    if (!document.getElementById('buys-entry')) {
+      var bcard = document.createElement('a');
+      bcard.id = 'buys-entry';
+      bcard.href = 'buys.html';
+      bcard.style.cssText = 'display:block;margin:12px 0 4px;padding:16px 20px;border-radius:16px;' +
+        'background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);' +
+        'text-decoration:none;color:var(--ink)';
+      bcard.innerHTML = '<span style="display:block;font-size:.78rem;font-weight:700;' +
+        'letter-spacing:.18em;color:var(--vermilion)">每日好買 · FACEBOOK × THREADS</span>' +
+        '<span style="display:block;font-family:\'Noto Serif TC\',serif;font-weight:900;' +
+        'font-size:1.25rem;margin:2px 0">日本必買・日本限定・超值 →</span>' +
+        '<span style="display:block;color:var(--muted);font-size:.94rem">' +
+        '每晚更新日本必買、只有日本有賣與超值商品，先收藏候選，確認後再列入必買清單。</span>';
+      var picksCard = document.getElementById('picks-entry');
+      if (picksCard && picksCard.parentNode) picksCard.parentNode.insertBefore(bcard, picksCard.nextSibling);
+    }
+
     var el = document.getElementById('countdown');
     if (el) {
       var depart = new Date(2027, 0, 19);
