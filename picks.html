@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <link rel="icon" href="data:," />
-<title>每日收集｜東京好吃好玩活動</title>
+<title>每日收集｜東京好吃好玩活動好買</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
@@ -67,7 +67,7 @@
   .card h3{margin:0 0 4px;font-size:1.12rem}
   .chip{display:inline-block;font-size:.78rem;font-weight:700;padding:2px 10px;border-radius:999px;
     background:var(--surface-2);color:var(--indigo);margin-right:6px;vertical-align:2px}
-  .chip.food{color:var(--vermilion)} .chip.fun{color:var(--teal)} .chip.event{color:var(--gold)}
+  .chip.food{color:var(--vermilion)} .chip.fun{color:var(--teal)} .chip.event{color:var(--gold)} .chip.shop{color:var(--indigo)}
   .meta{color:var(--muted);font-size:.92rem;margin:2px 0 8px}
   .card p{margin:6px 0}
   .card .label{font-weight:700}
@@ -83,7 +83,7 @@
   <div class="gate-card" id="gate-card">
     <p class="gate-kicker">2027 冬 · 東京自助</p>
     <h1 class="gate-title">每日收集</h1>
-    <p class="gate-sub">東京及周邊一日遊的好吃、好玩與活動<br>請輸入密碼查看</p>
+    <p class="gate-sub">東京及周邊一日遊的好吃、好玩、活動與好買<br>請輸入密碼查看</p>
     <form id="gate-form" novalidate>
       <label for="gate-password">密碼</label>
       <input id="gate-password" type="password" inputmode="numeric" autocomplete="current-password" placeholder="請輸入密碼" aria-describedby="gate-error" />
@@ -96,7 +96,7 @@
 <div id="app"><div class="wrap">
   <header class="page">
     <p class="kicker">每日收集 · FACEBOOK × THREADS</p>
-    <h1>東京好吃、好玩、活動</h1>
+    <h1>東京好吃、好玩、活動、好買</h1>
     <p>每天晚上整理的新發現，先收藏候選，確認後再排進行程。</p>
     <p><a href="index.html">← 回東京行程總表</a></p>
   </header>
@@ -105,6 +105,7 @@
     <button type="button" data-filter="好吃" aria-pressed="false">好吃</button>
     <button type="button" data-filter="好玩" aria-pressed="false">好玩</button>
     <button type="button" data-filter="活動" aria-pressed="false">活動</button>
+    <button type="button" data-filter="好買" aria-pressed="false">好買</button>
   </div>
   <div id="list"></div>
   <footer id="foot"></footer>
@@ -278,7 +279,7 @@ function chacha20(key, nonce, data) {
     });
   }
   function chipClass(cat) {
-    return cat === '好吃' ? 'food' : cat === '好玩' ? 'fun' : 'event';
+    return cat === '好吃' ? 'food' : cat === '好玩' ? 'fun' : cat === '好買' ? 'shop' : 'event';
   }
   function render(filter) {
     var data = window.PICKS || {days: []};
