@@ -3,8 +3,55 @@
 // source（Facebook/Threads）、why、when（販售期間）、price、transport、fit、note、url（原貼文）。
 // 內容公開存放，只寫公開資訊，不寫家人私人資料。
 window.PICKS = {
-  updated: "2026-12-21",
+  updated: "2026-12-22",
   days: [
+    {
+      date: "2026-12-22",
+      items: [
+        {
+                "cat": "好買",
+                "tag": "日本限定",
+                "title": "ちいかわベーカリー mini（吉伊卡哇麵包店 mini）限定臉型麵包組",
+                "area": "大丸東京店 B1（東京車站八重洲北口直結）",
+                "source": "Threads",
+                "why": "2026/12/18 新開的 mini 店，限定 3 款角色臉型麵包禮盒（吉伊卡哇／小八／兔兔）只有這間店，另有吐司與餅乾鐵罐；學生與送禮都討喜。",
+                "when": "2026/12/18 起常設，10:00–20:00；開幕初期數位整理券入場（當日 8:00 起受付，依官方 X 公告）",
+                "price": "限定麵包組 ¥1,770、吐司約 ¥950（查證）；台灣價未查證，不宣稱超值",
+                "transport": "JR 上野到東京站約 5 分鐘，八重洲北口出站即達",
+                "fit": "1/22 有樂町一帶順路；要先搶整理券，建議當天早上先處理",
+                "note": "麵包賞味期限短，適合買回住宿吃、不適合帶回台灣；餅乾鐵罐較適合送禮。免稅未查證（百貨退稅櫃檯辦理）。非業配（媒體貼文）。",
+                "url": "https://www.threads.com/@utravel/post/DhFeDSFnUy-"
+        },
+        {
+                "cat": "好買",
+                "tag": "必買",
+                "title": "岡田謹製あんバタ屋 あんバタフィナンシェ（紅豆奶油費南雪）",
+                "area": "東京車站八重洲北口 TOKYO GIFT PALETTE（改札外）",
+                "source": "Facebook（日文貼文）",
+                "why": "東京車站排隊名店招牌，北海道小豆餡配焦香奶油費南雪，和洋折衷、長輩也合口味；常設店只有東京車站、新宿、大宮三間，屬關東限定伴手禮。",
+                "when": "常設櫃，全年販售",
+                "price": "4 入 ¥1,134、6 入 ¥1,620（查證）；台灣價未查證，不宣稱超值",
+                "transport": "JR 上野到東京站約 5 分鐘",
+                "fit": "1/22 有樂町一帶或回程前順路；熱門時段常排隊，建議上午買",
+                "note": "賞味期限約 1 個月、常溫個包裝，體積小好帶，適合送禮。免稅未查證。非業配（媒體實食貼文）。",
+                "url": "https://www.facebook.com/BuzzFeedJapan/posts/pfbid0RvCAUvg18U9EpD8Yrqshpa7g3tcy9gXupFgshno8KKyTmA3CdwzJHiMR2rakbBWwl"
+        },
+        {
+                "cat": "好買",
+                "tag": "日本限定",
+                "title": "A Bite Coffee クッキー（東京車站限定咖啡夾心餅乾）",
+                "area": "東京車站 Gransta 東京 B1 地下丸之內改札內（改札內）",
+                "source": "Facebook（日文貼文）",
+                "why": "2026 年 9 月新開的咖啡菓子專門店，招牌餅乾夾黑巧克力、咬下有濃縮咖啡醬流出；拿下 2026 東京車站限定伴手禮銷售榜第 7 名，只有這間店買得到。",
+                "when": "常設店，約 8:00–22:00（週日及假日至 21:00）",
+                "price": "4 枚入 ¥1,458（查證）；台灣價未查證，不宣稱超值",
+                "transport": "JR 上野到東京站約 5 分鐘；店在改札內，需有車票或入場券進站",
+                "fit": "1/22 有樂町一帶或搭車經過東京站時順路",
+                "note": "常溫個包裝、體積小；賞味期限與免稅未查證，購買時看盒上標示。咖啡味濃，學生可能較不合適，適合大人與送禮。非業配（雜誌貼文）。",
+                "url": "https://www.facebook.com/ellegourmetjp/posts/pfbid0ErhFdPvFF1VwgBojATTosFdRRV6XXmFxiRWngtWGgXkgCWLNiUd6ZuVdG2t3VaB6l"
+        }
+]
+    },
     {
       date: "2026-12-21",
       items: [

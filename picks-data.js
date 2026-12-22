@@ -3,8 +3,83 @@
 // transport、fit、note、url（原貼文）、tabelog（{score, count, url}，餐廳才填）。
 // 內容公開存放，只寫公開資訊，不寫家人私人資料。
 window.PICKS = {
-  updated: "2026-12-21",
+  updated: "2026-12-22",
   days: [
+    {
+      date: "2026-12-22",
+      items: [
+        {
+                "cat": "好吃",
+                "title": "迪士尼海洋 凱茲堡餐飲廣場 期間限定甜味印度餅",
+                "area": "東京迪士尼海洋 美國海濱 Cape Cod Cook-Off",
+                "source": "Threads",
+                "why": "1/21 迪士尼海洋當天就吃得到的新甜點，下午茶時段限定，適合排隊空檔或長輩休息時分食，不用另外跑一趟。",
+                "when": "2026/12/26–2027/4/11，每日 14:00–17:00 販售（貼文查證）",
+                "price": "價格未查證（官方菜單頁未見此品項，出發前在官方 App 確認）",
+                "transport": "園內美國海濱，近玩具總動員瘋狂遊戲屋一帶",
+                "fit": "1/21 迪士尼海洋下午 14:00–17:00 之間順路",
+                "note": "只有下午三小時販售，錯過就沒有；是否可用行動點餐未查證。非牛肉品項。",
+                "url": "https://www.threads.com/@jun_love_tokyodisney/post/DgyswK0k-fn"
+        },
+        {
+                "cat": "好吃",
+                "title": "珈琲天国（淺草老喫茶・「天国」燒印熱鬆餅）",
+                "area": "淺草 1-41-9（六區通，淺草站步行約 5–8 分鐘）",
+                "source": "Facebook",
+                "why": "昭和風老喫茶，招牌熱鬆餅烙上「天国」字樣、熱狗堡也受歡迎，杯盤都有店名，拍照有記憶點；無牛肉問題，長輩學生都合適。Tabelog 約 3.6（約 731 則，第三方彙整、出發前再核對，店家頁連結未查證）。",
+                "when": "12:00–18:30，週二公休（1/20 週三有營業）",
+                "price": "熱鬆餅單品 ¥750、套餐（附咖啡或紅茶）¥1,400、熱狗約 ¥480–580；只收現金、每人需點一杯飲料",
+                "transport": "上野搭銀座線到淺草約 10 分鐘，步行約 5–8 分鐘",
+                "fit": "1/20 淺草日下午茶候選，與傳法院通、六區一帶順路",
+                "note": "只有約 15 席、不能訂位，5 人可能要等或拆桌；現點現烤出餐慢，別排在趕時間前。",
+                "url": "https://www.facebook.com/ericlovetokyou/posts/pfbid0RCURwoSnyMJ3u9gem1nRP68N3DnBrvReqP4ML2MEAPhi6vQGvMWccRx5dou59GmNl"
+        },
+        {
+                "cat": "好吃",
+                "title": "うさぎや 上野本店（東京三大銅鑼燒之一）",
+                "area": "上野 1-10-10（御徒町站步行約 4 分鐘）",
+                "source": "Facebook",
+                "why": "1913 年創業、Tabelog 和菓子百名店 2026，銅鑼燒皮濕潤、豆餡清爽；離住宿很近，外帶當點心或伴手禮都方便，長輩也喜歡。",
+                "when": "9:00–18:00，週三公休（1/20 買不到）",
+                "price": "銅鑼燒約 ¥240–270／個（來源不一、出發前再核對）；只收現金",
+                "transport": "住宿一帶步行約 10 分鐘，或御徒町站步行約 4 分鐘",
+                "fit": "1/24 上野日或任一非週三早上出門順路買；16:00 後買銅鑼燒建議先電話預約",
+                "note": "賞味期限約含購買日 2 天，不適合帶回台灣送禮，買來當天或隔天吃最好。",
+                "url": "https://www.facebook.com/tada.tokyo/posts/pfbid0gV3RrmJWziVB7jPwQZXeVsWa9C3WVYrsSGr6VA3z3dcRwcMdJqwjbUvjFdSvcdtml",
+                "tabelog": {
+                        "score": 3.84,
+                        "count": 4103,
+                        "url": "https://tabelog.com/tokyo/A1311/A131101/13003599/"
+                }
+        },
+        {
+                "cat": "好吃",
+                "title": "名代 宇奈とと 上野店（平價炭火鰻魚飯）",
+                "area": "上野 6-11-15（阿美橫町巷內）",
+                "source": "Facebook",
+                "why": "炭火現烤鰻魚飯價格親民，對應必吃清單的鰻魚飯；就在阿美橫町、離住宿近，5 人吃一餐負擔小，無牛肉問題。Tabelog 評分未查證。",
+                "when": "約 10:00–23:00（來源不一，出發前再核對）",
+                "price": "鰻魚丼約 ¥640 起、鰻重約 ¥1,060 起（連鎖菜單價、各店可能不同）",
+                "transport": "住宿步行到阿美橫町約 10 分鐘",
+                "fit": "1/24 上野・阿美橫町順路午晚餐候選，或任一晚回住宿前",
+                "note": "台北已開分店（2026/12/18），不是日本限定；價值在上野現烤與價格。店面不大、熱門時段可能排隊。",
+                "url": "https://www.facebook.com/li.yi.qun.890875/posts/pfbid02Dz276uBZD4LHCyyXEeY7ZNMPqUSCjv74LsYiREgBNkgyrUk8sKNvyMUA8kse6Crhl"
+        },
+        {
+                "cat": "好吃",
+                "title": "EKIYOKO BAKE（鎌倉長谷・香料奶茶與栗子塔）",
+                "area": "鎌倉市長谷 2-14-11（江之電長谷站旁）",
+                "source": "Threads",
+                "why": "台灣創作者推薦的隱藏甜點店：奶泡濃郁的香料奶茶、栗子塔被評為今年最喜歡；也有抹茶司康與塔類，學生會喜歡。Tabelog 評分未查證。",
+                "when": "約 10:00–18:00（出發前再核對）",
+                "price": "塔類約 ¥580–680（評論價，出發前再核對）；內用每人需點飲料",
+                "transport": "上野到鎌倉約 1 小時多，再轉江之電到長谷",
+                "fit": "目前行程沒有鎌倉日；若之後想換一天去鎌倉（大佛、長谷寺）可順路，否則先收藏",
+                "note": "店小座位少；栗子塔為季節品項，1 月是否還有未查證。",
+                "url": "https://www.threads.com/@yoyoeatfood/post/DhKzpbBn6x1"
+        }
+]
+    },
     {
       date: "2026-12-21",
       items: [
