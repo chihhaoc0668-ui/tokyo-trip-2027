@@ -1,6 +1,6 @@
 // 每日好買資料：每天在 days 最前面新增一天，updated 改為當天日期。
 // 欄位：cat（固定「好買」）、tag（必買／日本限定／超值）、title、area（購買通路／區域）、
-// source（Facebook/Threads）、why、when（販售期間）、price、transport、fit、note、url（原貼文）。
+// source（Facebook/Threads）、why、when（販售期間）、price、transport、fit、note、url（原貼文）、imgs（1~2 張真實照片，img/picks/ 下 SVG）。
 // 內容公開存放，只寫公開資訊，不寫家人私人資料。
 window.PICKS = {
   updated: "2026-12-22",
@@ -20,7 +20,8 @@ window.PICKS = {
                 "transport": "JR 上野到東京站約 5 分鐘，八重洲北口出站即達",
                 "fit": "1/22 有樂町一帶順路；要先搶整理券，建議當天早上先處理",
                 "note": "麵包賞味期限短，適合買回住宿吃、不適合帶回台灣；餅乾鐵罐較適合送禮。免稅未查證（百貨退稅櫃檯辦理）。非業配（媒體貼文）。",
-                "url": "https://www.threads.com/@utravel/post/DhFeDSFnUy-"
+                "url": "https://www.threads.com/@utravel/post/DhFeDSFnUy-",
+                "imgs": ["img/picks/20261222-chiikawa-bakery-1.svg", "img/picks/20261222-chiikawa-bakery-2.svg"]
         },
         {
                 "cat": "好買",
@@ -34,7 +35,8 @@ window.PICKS = {
                 "transport": "JR 上野到東京站約 5 分鐘",
                 "fit": "1/22 有樂町一帶或回程前順路；熱門時段常排隊，建議上午買",
                 "note": "賞味期限約 1 個月、常溫個包裝，體積小好帶，適合送禮。免稅未查證。非業配（媒體實食貼文）。",
-                "url": "https://www.facebook.com/BuzzFeedJapan/posts/pfbid0RvCAUvg18U9EpD8Yrqshpa7g3tcy9gXupFgshno8KKyTmA3CdwzJHiMR2rakbBWwl"
+                "url": "https://www.facebook.com/BuzzFeedJapan/posts/pfbid0RvCAUvg18U9EpD8Yrqshpa7g3tcy9gXupFgshno8KKyTmA3CdwzJHiMR2rakbBWwl",
+                "imgs": ["img/picks/20261222-anbata-financier-1.svg", "img/picks/20261222-anbata-financier-2.svg"]
         },
         {
                 "cat": "好買",
@@ -48,7 +50,8 @@ window.PICKS = {
                 "transport": "JR 上野到東京站約 5 分鐘；店在改札內，需有車票或入場券進站",
                 "fit": "1/22 有樂町一帶或搭車經過東京站時順路",
                 "note": "常溫個包裝、體積小；賞味期限與免稅未查證，購買時看盒上標示。咖啡味濃，學生可能較不合適，適合大人與送禮。非業配（雜誌貼文）。",
-                "url": "https://www.facebook.com/ellegourmetjp/posts/pfbid0ErhFdPvFF1VwgBojATTosFdRRV6XXmFxiRWngtWGgXkgCWLNiUd6ZuVdG2t3VaB6l"
+                "url": "https://www.facebook.com/ellegourmetjp/posts/pfbid0ErhFdPvFF1VwgBojATTosFdRRV6XXmFxiRWngtWGgXkgCWLNiUd6ZuVdG2t3VaB6l",
+                "imgs": ["img/picks/20261222-abite-coffee-1.svg", "img/picks/20261222-abite-coffee-2.svg"]
         }
 ]
     },
@@ -67,7 +70,8 @@ window.PICKS = {
                   "transport": "JR 上野到東京站約 5 分鐘；1/23 池袋東武櫃也順路",
                   "fit": "1/22 有樂町一帶或 1/23 池袋順路；建議上午買，熱門時段常排 20–40 分鐘、午後可能售完",
                   "note": "常溫保存、賞味期限約 1 個月以上（以盒上日期為準）；體積小好帶。免稅與否未查證（車站構內櫃通常不免稅）。非業配貼文（購物社團分享）。",
-                  "url": "https://www.facebook.com/ilikeshoppinginjapan2020/posts/pfbid0JsQw7p74eaQAXKzmA5NHbFu4sVMoZBKAXYV2aFDu8ctJnJ5J7AJFvv92yvTyyLX2l"
+                  "url": "https://www.facebook.com/ilikeshoppinginjapan2020/posts/pfbid0JsQw7p74eaQAXKzmA5NHbFu4sVMoZBKAXYV2aFDu8ctJnJ5J7AJFvv92yvTyyLX2l",
+                  "imgs": ["img/picks/20261221-ny-perfect-cheese-1.svg", "img/picks/20261221-ny-perfect-cheese-2.svg"]
         },
         {
                   "cat": "好買",
@@ -81,7 +85,8 @@ window.PICKS = {
                   "transport": "JR 上野到東京站約 5 分鐘，八重洲北口改札外 1 樓",
                   "fit": "1/22 有樂町一帶順路；限定款要掐開店或 17:30 時段",
                   "note": "限定款需冷藏、賞味期限含購買日僅 4 天，不適合帶回台灣送禮，適合買回住宿當晚吃；常溫夾心款較適合送禮。免稅未查證。",
-                  "url": "https://www.facebook.com/groups/1454328534797188/permalink/4770876906475651/"
+                  "url": "https://www.facebook.com/groups/1454328534797188/permalink/4770876906475651/",
+                  "imgs": ["img/picks/20261221-pista-tokyo-1.svg", "img/picks/20261221-pista-tokyo-2.svg"]
         },
         {
                   "cat": "好買",
@@ -95,7 +100,8 @@ window.PICKS = {
                   "transport": "上野出發約 15 分鐘到有樂町，步行約 5 分鐘",
                   "fit": "1/22 有樂町一帶順路（原神 SHOP 日）",
                   "note": "焦糖約可放 1 個月（評論說法，以包裝為準）；熱門口味中午前可能售完。免稅未查證。",
-                  "url": "https://www.threads.com/@xuqingqing607/post/DhC9SfakREB"
+                  "url": "https://www.threads.com/@xuqingqing607/post/DhC9SfakREB",
+                  "imgs": ["img/picks/20261221-number-sugar-1.svg", "img/picks/20261221-number-sugar-2.svg"]
         },
       ]
     },
@@ -113,7 +119,8 @@ window.PICKS = {
           transport: "上野搭銀座線到淺草約 10 分鐘，淺草寺旁步行即達",
           fit: "1/20 淺草日順路",
           note: "熱門款可能缺貨，地墊體積不小、買前想好行李空間；部分貼文有抽獎活動，屬宣傳性質。",
-          url: "https://www.facebook.com/reel/4646656825603581/"
+          url: "https://www.facebook.com/reel/4646656825603581/",
+          imgs: ["img/picks/20261220-beams-asakusa-1.svg", "img/picks/20261220-beams-asakusa-2.svg"]
         },
         {
           cat: "好買", tag: "必買",
@@ -126,7 +133,8 @@ window.PICKS = {
           transport: "JR 上野到東京站約 5 分鐘，八重洲北口改札外 1 樓",
           fit: "1/22 有樂町一帶順路，或任一天經過東京車站時買",
           note: "賞味期限約 20 天，太早買送人要留意日期；生布蕾塔需冷藏且限量領券，不適合帶回台灣。",
-          url: "https://www.threads.com/@_yun_2000/post/DgpQY8fozli"
+          url: "https://www.threads.com/@_yun_2000/post/DgpQY8fozli",
+          imgs: ["img/picks/20261220-brulee-merize-1.svg", "img/picks/20261220-brulee-merize-2.svg"]
         },
         {
           cat: "好買", tag: "超值",
@@ -139,7 +147,8 @@ window.PICKS = {
           transport: "JR 上野到東京站約 5 分鐘，Gransta 丸之內 B1 改札外",
           fit: "與 BRULEE MERIZE 同在東京車站一帶，可同一趟買齊",
           note: "原貼文是代購帳號，屬宣傳性質；保存期限約 180–300 天，魚介粉末帶回台灣基本沒問題，仍建議出發前確認海關規定。",
-          url: "https://www.threads.com/@minjpselect/post/DgmAVbcE2Ya"
+          url: "https://www.threads.com/@minjpselect/post/DgmAVbcE2Ya",
+          imgs: ["img/picks/20261220-kayanoya-1.svg", "img/picks/20261220-kayanoya-2.svg"]
         },
         {
           cat: "好買", tag: "日本限定",
@@ -152,7 +161,8 @@ window.PICKS = {
           transport: "1/29 回程在成田機場出境後購買",
           fit: "1/29 回台灣前",
           note: "來源是旅遊平台的推廣影片，價格與販售航廈出發前再核對；同支影片另有飛行熊貓年輪蛋糕 ¥540 等機場限定品。",
-          url: "https://www.facebook.com/reel/1877285713467336/"
+          url: "https://www.facebook.com/reel/1877285713467336/",
+          imgs: ["img/picks/20261220-tokyo-banana-matcha-1.svg", "img/picks/20261220-tokyo-banana-matcha-2.svg"]
         }
       ]
     }

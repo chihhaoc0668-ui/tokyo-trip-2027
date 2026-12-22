@@ -1,6 +1,6 @@
 // 每日收集資料：每天在 days 最前面新增一天，updated 改為當天日期。
 // 欄位：cat（好吃/好玩/活動）、title、area、source（Facebook/Threads）、why、when、price、
-// transport、fit、note、url（原貼文）、tabelog（{score, count, url}，餐廳才填）。
+// transport、fit、note、url（原貼文）、imgs（1~2 張真實照片，img/picks/ 下 SVG）、tabelog（{score, count, url}，餐廳才填）。
 // 內容公開存放，只寫公開資訊，不寫家人私人資料。
 window.PICKS = {
   updated: "2026-12-22",
@@ -19,7 +19,8 @@ window.PICKS = {
                 "transport": "園內美國海濱，近玩具總動員瘋狂遊戲屋一帶",
                 "fit": "1/21 迪士尼海洋下午 14:00–17:00 之間順路",
                 "note": "只有下午三小時販售，錯過就沒有；是否可用行動點餐未查證。非牛肉品項。",
-                "url": "https://www.threads.com/@jun_love_tokyodisney/post/DgyswK0k-fn"
+                "url": "https://www.threads.com/@jun_love_tokyodisney/post/DgyswK0k-fn",
+                "imgs": ["img/picks/20261222-disneysea-naan-1.svg", "img/picks/20261222-disneysea-naan-2.svg"]
         },
         {
                 "cat": "好吃",
@@ -32,7 +33,8 @@ window.PICKS = {
                 "transport": "上野搭銀座線到淺草約 10 分鐘，步行約 5–8 分鐘",
                 "fit": "1/20 淺草日下午茶候選，與傳法院通、六區一帶順路",
                 "note": "只有約 15 席、不能訂位，5 人可能要等或拆桌；現點現烤出餐慢，別排在趕時間前。",
-                "url": "https://www.facebook.com/ericlovetokyou/posts/pfbid0RCURwoSnyMJ3u9gem1nRP68N3DnBrvReqP4ML2MEAPhi6vQGvMWccRx5dou59GmNl"
+                "url": "https://www.facebook.com/ericlovetokyou/posts/pfbid0RCURwoSnyMJ3u9gem1nRP68N3DnBrvReqP4ML2MEAPhi6vQGvMWccRx5dou59GmNl",
+                "imgs": ["img/picks/20261222-coffee-tengoku-1.svg", "img/picks/20261222-coffee-tengoku-2.svg"]
         },
         {
                 "cat": "好吃",
@@ -46,6 +48,7 @@ window.PICKS = {
                 "fit": "1/24 上野日或任一非週三早上出門順路買；16:00 後買銅鑼燒建議先電話預約",
                 "note": "賞味期限約含購買日 2 天，不適合帶回台灣送禮，買來當天或隔天吃最好。",
                 "url": "https://www.facebook.com/tada.tokyo/posts/pfbid0gV3RrmJWziVB7jPwQZXeVsWa9C3WVYrsSGr6VA3z3dcRwcMdJqwjbUvjFdSvcdtml",
+                "imgs": ["img/picks/20261222-usagiya-1.svg", "img/picks/20261222-usagiya-2.svg"],
                 "tabelog": {
                         "score": 3.84,
                         "count": 4103,
@@ -63,7 +66,8 @@ window.PICKS = {
                 "transport": "住宿步行到阿美橫町約 10 分鐘",
                 "fit": "1/24 上野・阿美橫町順路午晚餐候選，或任一晚回住宿前",
                 "note": "台北已開分店（2026/12/18），不是日本限定；價值在上野現烤與價格。店面不大、熱門時段可能排隊。",
-                "url": "https://www.facebook.com/li.yi.qun.890875/posts/pfbid02Dz276uBZD4LHCyyXEeY7ZNMPqUSCjv74LsYiREgBNkgyrUk8sKNvyMUA8kse6Crhl"
+                "url": "https://www.facebook.com/li.yi.qun.890875/posts/pfbid02Dz276uBZD4LHCyyXEeY7ZNMPqUSCjv74LsYiREgBNkgyrUk8sKNvyMUA8kse6Crhl",
+                "imgs": ["img/picks/20261222-unatoto-1.svg", "img/picks/20261222-unatoto-2.svg"]
         },
         {
                 "cat": "好吃",
@@ -76,7 +80,8 @@ window.PICKS = {
                 "transport": "上野到鎌倉約 1 小時多，再轉江之電到長谷",
                 "fit": "目前行程沒有鎌倉日；若之後想換一天去鎌倉（大佛、長谷寺）可順路，否則先收藏",
                 "note": "店小座位少；栗子塔為季節品項，1 月是否還有未查證。",
-                "url": "https://www.threads.com/@yoyoeatfood/post/DhKzpbBn6x1"
+                "url": "https://www.threads.com/@yoyoeatfood/post/DhKzpbBn6x1",
+                "imgs": ["img/picks/20261222-ekiyoko-bake-1.svg", "img/picks/20261222-ekiyoko-bake-2.svg"]
         }
 ]
     },
@@ -94,7 +99,8 @@ window.PICKS = {
                   "transport": "住宿一帶步行到上野公園約 15–20 分鐘",
                   "fit": "1/24 上野東照宮・冬牡丹同在上野公園，可同日排；決定去的話 1/7 前買早割最划算",
                   "note": "博物館正門不售票，要先在售票平台（Asoview、Seven Ticket、Square Enix App、JRE MALL 等）買日期指定票；5 人早割約 ¥13,100（一般 3＋學生 1＋兒童 1）。",
-                  "url": "https://www.threads.com/@wan_henshubu/post/DhG6-kEjgvm"
+                  "url": "https://www.threads.com/@wan_henshubu/post/DhG6-kEjgvm",
+                  "imgs": ["img/picks/20261221-ff40-exhibition-1.svg", "img/picks/20261221-ff40-exhibition-2.svg"]
         },
         {
                   "cat": "好吃",
@@ -107,7 +113,8 @@ window.PICKS = {
                   "transport": "上野搭銀座線到淺草約 10 分鐘，步行約 5 分鐘",
                   "fit": "1/20 淺草日順路（但可能週三公休，備案性質）；或改天經過淺草時",
                   "note": "夫妻經營、出餐慢，評論常見等 30–90 分鐘，起司吐司一組限點一份；趕時間不適合，Tabelog 評分未查證。",
-                  "url": "https://www.threads.com/@xuqingqing607/post/DhC9SfakREB"
+                  "url": "https://www.threads.com/@xuqingqing607/post/DhC9SfakREB",
+                  "imgs": ["img/picks/20261221-ginza-brazil-1.svg", "img/picks/20261221-ginza-brazil-2.svg"]
         },
         {
                   "cat": "好吃",
@@ -120,7 +127,8 @@ window.PICKS = {
                   "transport": "住宿步行約 5–10 分鐘到阿美橫町",
                   "fit": "1/24 下午阿美橫町順路；或任一晚回住宿前小吃",
                   "note": "現點現做很燙小心燙口；站著吃／外帶為主，長輩久站要留意。Tabelog 未查證（第三方站顯示 3.27）。",
-                  "url": "https://www.facebook.com/FPCChannel/posts/pfbid02RsEHkhvhmK7mMw7uNJhWHMm8w58KDJFBfgR7n4rDgeC93JF3JM9LxJxq57VhewYCl"
+                  "url": "https://www.facebook.com/FPCChannel/posts/pfbid02RsEHkhvhmK7mMw7uNJhWHMm8w58KDJFBfgR7n4rDgeC93JF3JM9LxJxq57VhewYCl",
+                  "imgs": ["img/picks/20261221-jugemu-1.svg", "img/picks/20261221-jugemu-2.svg"]
         },
         {
                   "cat": "活動",
@@ -133,7 +141,8 @@ window.PICKS = {
                   "transport": "上野出發約 30–40 分鐘到六本木站，步行約 3 分鐘",
                   "fit": "雨天備案或想看六本木夜景那晚；不在現有骨架順路線上，屬專程",
                   "note": "事前預約制（日期指定票），有空位才可當日窗口買；貼文建議白天去較有機會進互動裝置。",
-                  "url": "https://www.threads.com/@stay018/post/DhI09jeH65L"
+                  "url": "https://www.threads.com/@stay018/post/DhI09jeH65L",
+                  "imgs": ["img/picks/20261221-mariko-mori-1.svg", "img/picks/20261221-mariko-mori-2.svg"]
         },
         {
                   "cat": "好玩",
@@ -146,7 +155,8 @@ window.PICKS = {
                   "transport": "上野出發約 30 分鐘到原宿／表參道一帶",
                   "fit": "不在現有骨架上，適合排原宿半天或雨天備案時順路",
                   "note": "小規模展覽、專程去可能不夠充實，建議搭配原宿其他點；開放時間出發前再核對。",
-                  "url": "https://www.threads.com/@gohantabetaiii/post/DhFOtCLHy-G"
+                  "url": "https://www.threads.com/@gohantabetaiii/post/DhFOtCLHy-G",
+                  "imgs": ["img/picks/20261221-nio-exhibition-1.svg", "img/picks/20261221-nio-exhibition-2.svg"]
         },
       ]
     },
@@ -164,7 +174,8 @@ window.PICKS = {
           transport: "上野出發約 15–20 分鐘到銀座站，Ginza Sony Park 步行即達",
           fit: "1/22 有樂町一帶順路（展期最後幾天）；也可與 small MUJI 展同一趟銀座",
           note: "免預約、開場前不可排隊等候；混雜時可能發整理券或提早截止入場，建議平日去。",
-          url: "https://www.threads.com/@letsgojp_official/post/Dg8_YUyk0SP"
+          url: "https://www.threads.com/@letsgojp_official/post/Dg8_YUyk0SP",
+          imgs: ["img/picks/20261220-mymelody-exhibition-1.svg", "img/picks/20261220-mymelody-exhibition-2.svg"]
         },
         {
           cat: "活動",
@@ -177,7 +188,8 @@ window.PICKS = {
           transport: "上野出發約 15–20 分鐘到銀座站 B4 出口，步行約 3 分鐘",
           fit: "1/22 有樂町一帶順路，與美樂蒂展同一趟銀座；或任一雨天備案",
           note: "混雜時可能發號碼牌，官方說 2027 年 1 月上旬公布細節，出發前再查；休館跟隨 MUJI GINZA。",
-          url: "https://www.threads.com/@tanaka_tatsuya/post/DgzrnngoC8t"
+          url: "https://www.threads.com/@tanaka_tatsuya/post/DgzrnngoC8t",
+          imgs: ["img/picks/20261220-small-muji-1.svg", "img/picks/20261220-small-muji-2.svg"]
         },
         {
           cat: "好吃",
@@ -190,7 +202,8 @@ window.PICKS = {
           transport: "上野搭銀座線到淺草約 10 分鐘，淺草寺西側步行即達",
           fit: "1/20 淺草日下午順路加站（與已排抹茶擇一或分食）",
           note: "Tabelog 店家頁未查到；現點現做、尖峰要等，17:00 就關門不要太晚去。",
-          url: "https://www.threads.com/@fattsai/post/Dg2dI_yGL9l"
+          url: "https://www.threads.com/@fattsai/post/Dg2dI_yGL9l",
+          imgs: ["img/picks/20261220-kamon-no-kaori-1.svg", "img/picks/20261220-kamon-no-kaori-2.svg"]
         },
         {
           cat: "好吃",
@@ -204,6 +217,7 @@ window.PICKS = {
           fit: "1/23 池袋日午餐候選",
           note: "1/23 是週六，平日特餐不適用；假日尖峰可能等 60–90 分鐘，午餐時段多半不能訂位，建議抽整理券後先逛；不收現金說法，出發前核對。",
           url: "https://www.facebook.com/reel/1529137042276467/",
+          imgs: ["img/picks/20261220-espresso-d-works-1.svg", "img/picks/20261220-espresso-d-works-2.svg"],
           tabelog: { score: "3.35", count: "1,386 則評分（2026-12-20 查）", url: "http://tabelog.com/en/tokyo/A1305/A130501/13235737/party/" }
         },
         {
@@ -218,6 +232,7 @@ window.PICKS = {
           fit: "注意 1/20 週三可能定休、1/24 週日定休；適合 1/22 或 1/23 上午（平日吐司菜單 11:00 起、週六全天）",
           note: "只有 18 席、不可訂位，尖峰要抽號碼牌等；5 人同桌較吃力，適合分組或開店去。",
           url: "https://www.facebook.com/reel/35823799390598954/",
+          imgs: ["img/picks/20261220-pelican-cafe-1.svg", "img/picks/20261220-pelican-cafe-2.svg"],
           tabelog: { score: "3.70", count: "1,392 則評分（2026-12-20 查）", url: "https://tabelog.com/tw/tokyo/A1311/A131103/13212182/" }
         }
       ]
@@ -236,7 +251,8 @@ window.PICKS = {
           transport: "住宿一帶步行或一站到上野，進上野公園步行約 10 分鐘",
           fit: "1/24 上野日順路，或任一上午備案；1/25 週一休館不要排",
           note: "目前免預約，1/30 後週末才需預約，行程期間不用；熱門展可能排隊，避開週末上午。",
-          url: "https://www.facebook.com/tokyoartmuseum/posts/pfbid0BN6SryrgtsvRTjiaLM3CPyYbHS1iEitvTmPvLwVCWTnjDyETkA8gLWYFD6b1YK7ml"
+          url: "https://www.facebook.com/tokyoartmuseum/posts/pfbid0BN6SryrgtsvRTjiaLM3CPyYbHS1iEitvTmPvLwVCWTnjDyETkA8gLWYFD6b1YK7ml",
+          imgs: ["img/picks/20261219-orsay-exhibition-1.svg", "img/picks/20261219-orsay-exhibition-2.svg"]
         },
         {
           cat: "好吃",
@@ -250,6 +266,7 @@ window.PICKS = {
           fit: "任一晚宵夜或輕晚餐；1/24 阿美橫町後順路",
           note: "吧台約 11 席、不可訂位，尖峰排 40 分鐘以上；5 人同桌吃力，適合分組或非尖峰去；只收現金說法，出發前核對。",
           url: "https://www.facebook.com/reel/1843815040298359/",
+          imgs: ["img/picks/20261219-kamo-to-negi-1.svg", "img/picks/20261219-kamo-to-negi-2.svg"],
           tabelog: { score: "約 3.74（第三方彙整，未直接查證）", count: "評論數未查證", url: "https://www.lavietaste.com/en/restaurant/808" }
         },
         {
@@ -264,6 +281,7 @@ window.PICKS = {
           fit: "平日午餐備案，如 1/22 或 1/29；1/24 週日定休不要排",
           note: "19 席、不可訂位、只收現金；午餐尖峰要排隊，開店或 14:00 後較順。",
           url: "https://www.facebook.com/reel/1680313636521811/",
+          imgs: ["img/picks/20261219-issuntei-1.svg", "img/picks/20261219-issuntei-2.svg"],
           tabelog: { score: "3.49", count: "800 則評分（2026-12-19 查）", url: "https://tabelog.com/tokyo/A1311/A131106/13008492/" }
         },
         {
@@ -277,7 +295,8 @@ window.PICKS = {
           transport: "住宿一帶步行約 7 分鐘；JR 上野站步行約 2 分鐘",
           fit: "1/24 阿美橫町下午順路",
           note: "內容不能挑、賞味期限多為 1–3 個月，買回分食較適合；備好 ¥1,000 現金，早點去貨較齊。",
-          url: "https://www.facebook.com/reel/1135730325918043/"
+          url: "https://www.facebook.com/reel/1135730325918043/",
+          imgs: ["img/picks/20261219-shimura-shoten-1.svg", "img/picks/20261219-shimura-shoten-2.svg"]
         },
         {
           cat: "活動",
@@ -290,7 +309,8 @@ window.PICKS = {
           transport: "上野出發約 15–20 分鐘到水道橋／後樂園站",
           fit: "任一晚飯後散步；可接 1/23 池袋回程順路",
           note: "同篇貼文提的向島百花園梅祭是 2027/2/6–28，這趟看不到，不要排；戶外夜間注意保暖。",
-          url: "https://www.threads.com/@steven.wang1224/post/DhHy-u5CUTI"
+          url: "https://www.threads.com/@steven.wang1224/post/DhHy-u5CUTI",
+          imgs: ["img/picks/20261219-tokyo-dome-illumination-1.svg", "img/picks/20261219-tokyo-dome-illumination-2.svg"]
         }
       ]
     },
@@ -309,6 +329,7 @@ window.PICKS = {
           fit: "1/24 上野日晚上，或任一晚回住宿附近的晚餐備案",
           note: "熱門店建議先訂位；有桌費 ¥430／人；菜單也有肉類，點餐時避開牛肉即可。",
           url: "https://www.facebook.com/reel/1161034803555739/",
+          imgs: ["img/picks/20261218-renkon-1.svg", "img/picks/20261218-renkon-2.svg"],
           tabelog: { score: "總分未查證", count: "1,206 則評論", url: "https://s.tabelog.com/en/tokyo/A1311/A131101/13016705/dtlrvwlst/" }
         },
         {
@@ -322,7 +343,8 @@ window.PICKS = {
           transport: "上野搭銀座線到淺草約 10 分鐘，雷門旁步行 1 分鐘",
           fit: "1/20 淺草日順路",
           note: "Tabelog 店家頁未查到；部分來源寫只收現金，備好現金。",
-          url: "https://www.facebook.com/ericlovetokyou/posts/pfbid02ftkHaVaX1uzkhokniyJm8YhpKMsiYLTMzCLDq7JLTDo5dVjtFW1dcubrdnTW4FXEl"
+          url: "https://www.facebook.com/ericlovetokyou/posts/pfbid02ftkHaVaX1uzkhokniyJm8YhpKMsiYLTMzCLDq7JLTDo5dVjtFW1dcubrdnTW4FXEl",
+          imgs: ["img/picks/20261218-ryushotei-nishimura-1.svg", "img/picks/20261218-ryushotei-nishimura-2.svg"]
         },
         {
           cat: "好吃",
@@ -336,6 +358,7 @@ window.PICKS = {
           fit: "1/24 阿美橫町下午後，或任一晚宵夜",
           note: "不可訂位、只收現金；座位有路邊凳與煙味，長輩久坐與 5 人同桌較吃力，適合分組或短暫體驗。",
           url: "https://www.threads.com/@simonkok2468/post/Dg2QX5ejLtb",
+          imgs: ["img/picks/20261218-bunraku-1.svg", "img/picks/20261218-bunraku-2.svg"],
           tabelog: { score: "約 3.49（第三方彙整，未直接查證）", count: "評論數未查證", url: "https://tabelog.com/en/tokyo/A1311/A131101/13026650/dtlrvwlst/B433843222/" }
         },
         {
@@ -350,6 +373,7 @@ window.PICKS = {
           fit: "1/22 原神 SHOP 日前後（有樂町、日本橋一帶順路），或 1/24 下午分組",
           note: "只有 8 席，5 人同場要早訂；價格不低，適合當特別體驗而非正餐。",
           url: "https://www.facebook.com/reel/1720868326423251/",
+          imgs: ["img/picks/20261218-nib-cacao-1.svg", "img/picks/20261218-nib-cacao-2.svg"],
           tabelog: { score: "3.52", count: "125 人（約兩個月前資料）", url: "https://tabelog.com/sitemap/tokyo/A1302-A130202/ni/" }
         },
         {
@@ -363,7 +387,8 @@ window.PICKS = {
           transport: "上野到淺草約 10–15 分鐘，店在淺草 2-10-12",
           fit: "1/20 淺草日 18:00 場（會取代當晚晚餐安排）",
           note: "價格是最大門檻；這是表演秀不是正式比賽；觀眾挑戰可自由參加，長輩看秀即可。",
-          url: "https://www.facebook.com/funtime.com.tw/posts/pfbid0SPhZbEktNYfzkSAzTnnd6KRzLvwBZENY8DXPjFMo8ZmeU68Et3MypbTnkkxACh8Gl"
+          url: "https://www.facebook.com/funtime.com.tw/posts/pfbid0SPhZbEktNYfzkSAzTnnd6KRzLvwBZENY8DXPjFMo8ZmeU68Et3MypbTnkkxACh8Gl",
+          imgs: ["img/picks/20261218-asakusa-sumo-1.svg", "img/picks/20261218-asakusa-sumo-2.svg"]
         },
         {
           cat: "活動",
@@ -376,7 +401,8 @@ window.PICKS = {
           transport: "上野到淺草／押上約 10–20 分鐘",
           fit: "1/20 淺草日傍晚順路，或任一晚散步",
           note: "戶外夜間較冷，長輩注意保暖；只挑牛嶋神社＋河岸一段走就好，不必全程走完。",
-          url: "https://www.threads.com/@linshibi/post/DhElc8RCHO9"
+          url: "https://www.threads.com/@linshibi/post/DhElc8RCHO9",
+          imgs: ["img/picks/20261218-taketoro-1.svg", "img/picks/20261218-taketoro-2.svg"]
         },
         {
           cat: "活動",
@@ -389,7 +415,8 @@ window.PICKS = {
           transport: "JR 上野到東京站約 5 分鐘，丸之內出口步行即達",
           fit: "任一晚回住宿前順路；也可接 1/22 有樂町一帶",
           note: "同篇指南中多數聖誕點燈 12/25 就結束，這個到 2/14 才看得到；週末人多。",
-          url: "https://www.facebook.com/permalink.php?story_fbid=pfbid02yMEhc5CnopgWzoQMrpsf9PsUkvKyPffc2BzvJa3Z8ZqZYyFyk2FnN7KY2pfYrFABl&id=61583539357111"
+          url: "https://www.facebook.com/permalink.php?story_fbid=pfbid02yMEhc5CnopgWzoQMrpsf9PsUkvKyPffc2BzvJa3Z8ZqZYyFyk2FnN7KY2pfYrFABl&id=61583539357111",
+          imgs: ["img/picks/20261218-marunouchi-illumination-1.svg", "img/picks/20261218-marunouchi-illumination-2.svg"]
         }
       ]
     }

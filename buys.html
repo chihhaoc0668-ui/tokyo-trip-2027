@@ -69,6 +69,9 @@
     background:var(--surface-2);color:var(--indigo);margin-right:6px;vertical-align:2px}
   .chip.food{color:var(--vermilion)} .chip.fun{color:var(--teal)} .chip.event{color:var(--gold)} .chip.shop{color:var(--indigo)}
   .meta{color:var(--muted);font-size:.92rem;margin:2px 0 8px}
+  .imgs{display:flex;gap:8px;margin:10px 0}
+  .imgs img{flex:1 1 0;min-width:0;width:100%;height:180px;object-fit:cover;border-radius:12px;display:block}
+  @media (max-width:520px){.imgs img{height:150px}}
   .card p{margin:6px 0}
   .card .label{font-weight:700}
   .links{margin-top:10px;display:flex;gap:14px;flex-wrap:wrap;font-weight:700}
@@ -296,6 +299,11 @@ function chacha20(key, nonce, data) {
           esc(it.tag || it.cat) + '</span>' + esc(it.title) + '</h3>';
         var meta = [it.area, it.source].filter(Boolean).join(' · ');
         if (meta) html += '<p class="meta">' + esc(meta) + '</p>';
+        if (it.imgs && it.imgs.length) {
+          html += '<div class="imgs">' + it.imgs.slice(0, 2).map(function (src) {
+            return '<img src="' + esc(src) + '" alt="' + esc(it.title) + '" loading="lazy">';
+          }).join('') + '</div>';
+        }
         if (it.why) html += '<p>' + esc(it.why) + '</p>';
         if (it.when) html += '<p><span class="label">時間／日期：</span>' + esc(it.when) + '</p>';
         if (it.price) html += '<p><span class="label">價格：</span>' + esc(it.price) + '</p>';
