@@ -3,8 +3,103 @@
 // transport、fit、note、url（原貼文）、imgs（1~2 張真實照片，img/picks/ 下 SVG）、tabelog（{score, count, url}，餐廳才填）。
 // 內容公開存放，只寫公開資訊，不寫家人私人資料。
 window.PICKS = {
-  updated: "2026-12-22",
+  updated: "2026-12-23",
   days: [
+    {
+      date: "2026-12-23",
+      items: [
+        {
+                "cat": "活動",
+                "title": "東京晴空塔「雲上的浮世繪～三麗鷗角色與北齋展～」＋1/23 特別點燈",
+                "area": "東京晴空塔 天望甲板・天望迴廊（押上）",
+                "source": "Threads",
+                "why": "三麗鷗 6 位角色（Hello Kitty、布丁狗、大耳狗、帕恰狗、美樂蒂、酷洛米）結合葛飾北齋《神奈川沖浪裏》《凱風快晴》，高空拍照點、限定周邊與咖啡；特別點燈在行程期間只有 1/23（週六）一晚，錯過就沒有。",
+                "when": "展覽 2026/12/1–2027/3/2；特別點燈 2027/1/23 17:45–24:00（北齋與三麗鷗圖案每 15 分鐘交替）",
+                "price": "展覽本身不另收費，需展望台門票（票價未查證，出發前查官方）",
+                "transport": "上野搭銀座線到淺草轉東武／淺草線到押上，約 20–25 分鐘",
+                "fit": "1/23 池袋日晚上順路看點燈（不用上塔也能在塔下／隅田川邊看）；或 1/20 淺草日順路過橋上塔看展",
+                "note": "點燈只有指定日，1/19–29 期間僅 1/23；限定周邊需有對應門票才能買、每日限購。長輩步行量：只看點燈不登塔最輕鬆。",
+                "url": "https://www.threads.com/@sky_niko516/post/Dg9QsxemnGV",
+                "imgs": [
+                        "img/picks/20261223-skytree-sanrio-hokusai-1.svg",
+                        "img/picks/20261223-skytree-sanrio-hokusai-2.svg"
+                ]
+        },
+        {
+                "cat": "好吃",
+                "title": "MISOJYU ミソジュウ 淺草本店（味噌湯＋飯糰專門店）",
+                "area": "淺草 1-7-5（雷門步行約 3–5 分鐘）",
+                "source": "Facebook",
+                "why": "熱味噌湯配手作飯糰的日式早餐，招牌「滿滿蔬菜與角煮豚汁」，另有菇菇、豆腐、豆乳干貝等非牛選擇；冬天早上暖胃，長輩學生都合適。Tabelog 約 3.48（第三方彙整、出發前再核對，評論數與店家頁連結未查證）。",
+                "when": "8:00–16:00（早餐 8:00–10:00，10:00 後一般菜單；來源略有出入，去前核對）",
+                "price": "早餐套餐 ¥850 起；一般套餐約 ¥1,780–1,980（查證）",
+                "transport": "上野搭銀座線到淺草約 10 分鐘，步行約 5 分鐘",
+                "fit": "1/20 淺草日早餐／輕午餐候選，雷門旁順路",
+                "note": "約 22 席、不能訂位，熱門時段排隊，5 人建議 8:00 開門到或外帶飯糰；有一款牛筋味噌湯，不吃牛者避開該款。",
+                "url": "https://www.facebook.com/maggie.kuo.18/posts/pfbid02BLoKLGD4DxCnvbJsNjEnd23YU2kBKnBVSXp19hFir9WCEgs7u8hawSNAecpRdWGwl",
+                "imgs": [
+                        "img/picks/20261223-misojyu-1.svg",
+                        "img/picks/20261223-misojyu-2.svg"
+                ]
+        },
+        {
+                "cat": "好吃",
+                "title": "egg baby cafe（御徒町高架下・半熟蛋三明治）",
+                "area": "上野 5-10-9（御徒町站南口步行約 1–3 分鐘）",
+                "source": "Facebook",
+                "why": "離住宿最近的早午餐之一，招牌半熟蛋三明治、硬布丁與卡邦尼義大利麵，店內寬敞；無牛肉問題，適合全家。Tabelog 約 3.6（約 1,500 則，第三方彙整、出發前再核對）。",
+                "when": "10:00–22:00，全年無休（年末年初除外）",
+                "price": "未查證（預算約 ¥1,000–2,000／人）",
+                "transport": "住宿步行約 10 分鐘內（御徒町站旁）",
+                "fit": "任一天出發前早午餐或 1/24 上野日順路；離飯店近、長輩不用多走",
+                "note": "人氣店，開店前與午餐時段常排隊，留言提醒 10:00 前到較不用等 1 小時；半熟蛋多，長輩不吃半熟先確認。Tabelog 店家頁：https://tabelog.com/tokyo/A1311/A131101/13229207/",
+                "url": "https://www.facebook.com/leon.chen.9235/posts/pfbid0AkHixyLEcZMHjTAedCJWDrVqdSH4aJPJ9ctfpeqTGKCCiL7zbd8bFrH1CXFi2genl",
+                "imgs": [
+                        "img/picks/20261223-egg-baby-cafe-1.svg",
+                        "img/picks/20261223-egg-baby-cafe-2.svg"
+                ],
+                "tabelog": {
+                        "score": 3.6,
+                        "count": 1500,
+                        "url": "https://tabelog.com/tokyo/A1311/A131101/13229207/"
+                }
+        },
+        {
+                "cat": "好吃",
+                "title": "焼きあご塩らー麺 たかはし 上野店（烤飛魚鹽味拉麵）",
+                "area": "上野 4-1-5（御徒町站步行約 3 分鐘）",
+                "source": "Facebook",
+                "why": "烤飛魚高湯鹽味拉麵，湯頭清爽、冬天吃暖身；離住宿近、營業到深夜，行程晚歸也能吃。Tabelog 約 3.48（約 1,048 則，第三方彙整、出發前再核對，店家頁連結未查證）。",
+                "when": "11:00–23:00（來源略有出入，去前核對）",
+                "price": "約 ¥1,000–2,000／人（查證）",
+                "transport": "住宿步行約 8–10 分鐘",
+                "fit": "1/24 上野日或任一晚回住宿後宵夜候選",
+                "note": "無牛肉湯頭為主（叉燒為豬／雞），不吃牛者較安心，點餐仍確認配料；平日 15:00–17:00 較不用排；5 人同桌可能要等。",
+                "url": "https://www.facebook.com/denise.fang.2026/posts/pfbid0zPxjxdDMHuZYPRYYdvmjtkv9VPzxPunpEV466SsqWCiGUhoVuTuMoaNgU7FhpEW1l",
+                "imgs": [
+                        "img/picks/20261223-ramen-takahashi-ueno-1.svg",
+                        "img/picks/20261223-ramen-takahashi-ueno-2.svg"
+                ]
+        },
+        {
+                "cat": "活動",
+                "title": "D'FESTA THE ORIGIN in TOKYO（K-POP 9 組體驗型展覽）",
+                "area": "原宿 ヨドバシJ6ビル＋東急プラザ原宿「ハラカド」4F",
+                "source": "Threads（日文貼文）",
+                "why": "BTS、Stray Kids、TXT、aespa、ENHYPEN、IVE、RIIZE、CORTIS、G-DRAGON 共 9 組 48 人的大型體驗展，學生若有追 K-POP 會很有記憶點；兩會場合計約 2.5 小時。",
+                "when": "2027/1/8–3/28，日時指定制（每 30 分鐘入場）",
+                "price": "平日 ¥4,980、土日祝 ¥5,480／人（查證）；5 人全去約 ¥25,000 起",
+                "transport": "上野搭山手線到原宿約 30 分鐘",
+                "fit": "僅適合學生有興趣時分組去（大人陪同）；可排 1/22 或 1/23 空檔，需先線上買指定日時票",
+                "note": "票價高、全家去不划算，建議只讓有興趣的人去；入場特典隨機、不可選。學生喜好未確認前先當候選。",
+                "url": "https://www.threads.com/@whywhy.7878/post/Dg2j2v_k6-e",
+                "imgs": [
+                        "img/picks/20261223-dfesta-origin-1.svg",
+                        "img/picks/20261223-dfesta-origin-2.svg"
+                ]
+        }
+]
+    },
     {
       date: "2026-12-22",
       items: [

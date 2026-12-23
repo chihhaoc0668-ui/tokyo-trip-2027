@@ -3,8 +3,67 @@
 // source（Facebook/Threads）、why、when（販售期間）、price、transport、fit、note、url（原貼文）、imgs（1~2 張真實照片，img/picks/ 下 SVG）。
 // 內容公開存放，只寫公開資訊，不寫家人私人資料。
 window.PICKS = {
-  updated: "2026-12-22",
+  updated: "2026-12-23",
   days: [
+    {
+      date: "2026-12-23",
+      items: [
+        {
+                "cat": "好買",
+                "tag": "日本限定",
+                "title": "PARIS BUTTER CHOCOLAT（巴黎奶油巧克力）東京車站限定抹茶款",
+                "area": "東京車站 Gransta 東京（改札內）／大丸東京店 1F",
+                "source": "Threads",
+                "why": "法國發酵奶油做的船型餅乾夾生巧克力醬、白奶油與焦糖夏威夷豆，東京車站排隊伴手禮；Gransta 限定有抹茶款，合抹茶喜好，送禮體面。",
+                "when": "常設櫃；大丸店有分時段販售（上午 10:00／下午 15:00 起，售完為止）",
+                "price": "Gransta 限定抹茶／巧克力 8 入 ¥1,663（2026/12 雜誌查證）；大丸 PARIS BUTTER／CHOCOLAT 各 5 入 ¥918 起；台灣價未查證，不宣稱超值",
+                "transport": "JR 上野到東京站約 5 分鐘",
+                "fit": "1/22 有樂町一帶順路；Gransta 在改札內，要進站或買入場券，大丸店在改札外較方便",
+                "note": "賞味期限約 1 個月、常溫個包裝，體積小好帶；免稅未查證（百貨退稅櫃檯）。非業配（個人貼文）。",
+                "url": "https://www.threads.com/@yi811217/post/Dgu9XY6kvmg",
+                "imgs": [
+                        "img/picks/20261223-paris-butter-chocolat-1.svg",
+                        "img/picks/20261223-paris-butter-chocolat-2.svg"
+                ]
+        },
+        {
+                "cat": "好買",
+                "tag": "日本限定",
+                "title": "セブンプレミアムゴールド 金の生チョコレート（テオブロマ土屋主廚監修）",
+                "area": "全國 7-ELEVEN（住宿周邊就有）",
+                "source": "Threads",
+                "why": "東京巧克力名店テオブロマ主廚監修的冬季生巧克力，兩款（とろけるくちどけ／至福のひととき）可吃比較，專門店品質、便利商店價，學生長輩都愛。",
+                "when": "2026/12/15 起順次販售，冬季限定（2027 年 1 月可能售完）",
+                "price": "各 ¥498（稅込 ¥537.84，官方查證）；台灣價未查證，不宣稱超值",
+                "transport": "住宿步行範圍內的 7-ELEVEN 即可",
+                "fit": "任一晚回住宿當宵夜甜點；先買 2 款各 1 盒全家分食",
+                "note": "生巧克力需冷藏、保存期限短，適合在日本吃、不適合帶回台灣；是否含酒精未查證，學生吃前看包裝標示。免稅不適用。代購帳號貼文，價格以官方為準。",
+                "url": "https://www.threads.com/@juju_buytokyo/post/DhK4x4Ukhw9",
+                "imgs": [
+                        "img/picks/20261223-seven-gold-choco-1.svg",
+                        "img/picks/20261223-seven-gold-choco-2.svg"
+                ]
+        },
+        {
+                "cat": "好買",
+                "tag": "日本限定",
+                "title": "紀ノ国屋 ミニミニバッグスイーツ（甜點圖案迷你小包）",
+                "area": "紀ノ国屋 ecute 上野店（上野站內）、大丸東京店、東武池袋店等",
+                "source": "Threads",
+                "why": "LIBERTY 布料甜點圖案手掌大小包，附杯子蛋糕吊飾與愛心登山扣，可掛大包當小物袋；白／深藍 2 色，送禮自用都可愛，數量限定。",
+                "when": "2026/12/19 店頭發售，數量限定、售完為止",
+                "price": "各 ¥1,760（稅込，查證）；台灣價未查證，不宣稱超值",
+                "transport": "ecute 上野店就在上野站內，離住宿步行約 10 分鐘",
+                "fit": "1/24 上野日順路看；熱門款可能先售完，看到喜歡色先買",
+                "note": "尺寸約 11×12.5×5cm，輕巧不佔行李；免稅未查證。非業配（代購帳號貼文，價格以官方公告查證）。",
+                "url": "https://www.threads.com/@erjie_jp/post/DhHKxtnD9ol",
+                "imgs": [
+                        "img/picks/20261223-kinokuniya-mini-bag-1.svg",
+                        "img/picks/20261223-kinokuniya-mini-bag-2.svg"
+                ]
+        }
+]
+    },
     {
       date: "2026-12-22",
       items: [
