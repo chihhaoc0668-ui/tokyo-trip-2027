@@ -3,8 +3,83 @@
 // source（Facebook/Threads）、why、when（販售期間）、price、transport、fit、note、url（原貼文）、imgs（1~2 張真實照片，img/picks/ 下 SVG）。
 // 內容公開存放，只寫公開資訊，不寫家人私人資料。
 window.PICKS = {
-  updated: "2026-12-23",
+  updated: "2026-12-24",
   days: [
+    {
+            "date": "2026-12-24",
+            "items": [
+                    {
+                            "cat": "好買",
+                            "tag": "日本限定",
+                            "title": "Butter Butler「バターチュイールサンド バニラ」東京車站單店限定",
+                            "area": "JR東京車站 PLUSTA Gift 東京ギフトパレット（東海道新幹線八重洲北口改札旁，改札內）",
+                            "source": "Threads",
+                            "why": "12/18 新上市、全日本只有這一間店買得到的香草奶油薄餅夾心，紐西蘭發酵奶油杏仁薄餅夾香草奶霜，禮盒有電車鐵軌壓紋，送禮有東京限定記憶點。",
+                            "when": "2026/12/18 起販售；店 9:30–20:30（週末假日 9:00–20:30）",
+                            "price": "5入 ¥1,296、10入 ¥2,592（含稅，官方查證）；台灣價未查證，不宣稱超值",
+                            "transport": "JR上野到東京站約5分鐘；店在改札內，進站順路買",
+                            "fit": "1/22 有樂町一帶或任一天經過東京車站時買；回程前買最新鮮",
+                            "note": "賞味期限未查證，買時看盒上日期；常溫個包裝、體積小。免稅未查證。非業配（個人整理貼文）。",
+                            "url": "https://www.threads.com/@japan_limited_digger/post/DhK-OCZnI_r",
+                            "imgs": [
+                                    "img/picks/20261224-butter-butler-vanilla-1.svg"
+                            ]
+                    },
+                    {
+                            "cat": "好買",
+                            "tag": "日本限定",
+                            "title": "東京車站限定「駅長ピカチュウ」制服版娃娃／吊飾",
+                            "area": "Pokémon Store 東京車站店（東京車站一番街1F）",
+                            "source": "Threads",
+                            "why": "穿站長制服、戴精靈球帽、胸口繡 TOKYO Sta. 的皮卡丘，只有東京車站店有，其他寶可夢中心與台灣買不到；娃娃與吊飾兩種，學生與扭蛋模型喜好都合。",
+                            "when": "常設商品（庫存未查證）；店約 10:00–20:30（查證）",
+                            "price": "娃娃 ¥3,080、吊飾 ¥1,980（2026/12/1 調價後第三方查證，去前核對）；台灣價未查證，不宣稱超值",
+                            "transport": "JR上野到東京站約5分鐘，一番街在改札外",
+                            "fit": "1/22 有樂町順路，或與 Butter Butler 同一趟東京車站買齊",
+                            "note": "熱門款可能缺貨；體積小好帶。免稅未查證（滿額退稅看店內公告）。原貼文為代購招攬，價格以店內為準、不要跟代購下單。",
+                            "url": "https://www.threads.com/@yuan_john2024/post/DhU7mJcD0-9",
+                            "imgs": [
+                                    "img/picks/20261224-stationmaster-pikachu-1.svg",
+                                    "img/picks/20261224-stationmaster-pikachu-2.svg"
+                            ]
+                    },
+                    {
+                            "cat": "好買",
+                            "tag": "日本限定",
+                            "title": "セブンプレミアム「アイスになった チョコっとマシュマロ」",
+                            "area": "全國 7-ELEVEN（住宿周邊就有）",
+                            "source": "Threads",
+                            "why": "累計賣約590萬個的人氣巧克力棉花糖零食變成杯裝冰淇淋：可可粉、脆巧克力、棉花糖、香草冰淇淋四層，口感變化大，學生宵夜甜點。",
+                            "when": "2026/12/22 起順次販售，數量限定（2027年1月可能售完）",
+                            "price": "¥257.04（含稅，官方查證）；台灣價未查證，不宣稱超值",
+                            "transport": "住宿步行範圍內的 7-ELEVEN 即可",
+                            "fit": "任一晚回住宿當宵夜；看到先買，數量限定",
+                            "note": "需冷凍、在日本吃，不適合帶回台灣；120ml。免稅不適用。非業配（個人貼文）。",
+                            "url": "https://www.threads.com/@gotripeasy/post/DhMXWHjkyDE",
+                            "imgs": [
+                                    "img/picks/20261224-seven-marshmallow-ice-1.svg"
+                            ]
+                    },
+                    {
+                            "cat": "好買",
+                            "tag": "日本限定",
+                            "title": "茅乃舍 東京限定「和風だしスープ柚子」即溶湯包",
+                            "area": "東京銀座 茅乃舍（銀座3-4-8，11:00–20:00）等東京限定通路",
+                            "source": "Threads",
+                            "why": "東京限定柚子高湯即溶湯包，柚子香明顯、小包輕巧不佔行李，冬天回飯店或帶回台灣泡熱湯都方便，適合長輩與送禮。與12/20收集的鰹魚高湯包是不同商品，這次是柚子湯包。",
+                            "when": "常設限定商品（庫存未查證）",
+                            "price": "價格未查證（官方禮盒組有含此品）；台灣價未查證，不宣稱超值",
+                            "transport": "上野搭銀座線到銀座約15分鐘",
+                            "fit": "1/22 有樂町／銀座一帶順路",
+                            "note": "粉包常溫保存、體積小；成分含海鮮高湯可能性，送禮前看包裝標示。免稅未查證。非業配（個人貼文）。",
+                            "url": "https://www.threads.com/@konei.foodie/post/DhS2zNiE50l",
+                            "imgs": [
+                                    "img/picks/20261224-kayanoya-yuzu-soup-1.svg",
+                                    "img/picks/20261224-kayanoya-yuzu-soup-2.svg"
+                            ]
+                    }
+            ]
+    },
     {
       date: "2026-12-23",
       items: [
