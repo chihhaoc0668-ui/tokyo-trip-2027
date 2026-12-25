@@ -3,8 +3,65 @@
 // source（Facebook/Threads）、why、when（販售期間）、price、transport、fit、note、url（原貼文）、imgs（1~2 張真實照片，img/picks/ 下 SVG）。
 // 內容公開存放，只寫公開資訊，不寫家人私人資料。
 window.PICKS = {
-  updated: "2026-12-24",
+  updated: "2026-12-25",
   days: [
+    {
+            "date": "2026-12-25",
+            "items": [
+                    {
+                            "cat": "好買",
+                            "tag": "日本限定",
+                            "title": "COCORIS サンドクッキー ヘーゼルナッツと木苺（東京車站限定夾心餅乾）",
+                            "area": "COCORIS グランスタ東京店（JR東京車站改札內1F中央通路）",
+                            "source": "Threads",
+                            "why": "常設店只有東京車站這一間，榛果醬＋覆盆子醬夾厚巧克力的夾心餅乾，曾拿東京車站伴手禮銷售榜第1；原貼文說6枚兩人吃不夠。個包裝好分送、常溫好帶。",
+                            "when": "常設商品；店約8:00–22:00（週日假日到21:00，查證）",
+                            "price": "6入 ¥1,620、10入 ¥2,700（含稅，2026/12/1官方價查證）；台灣價未查證，不宣稱超值",
+                            "transport": "JR上野到東京站約5分鐘；店在改札內，進站順路買",
+                            "fit": "1/22 有樂町一帶或任一天經過東京車站；回程前買最新鮮",
+                            "note": "賞味期限有資料說製造日起約60天、常溫保存，買時看盒上日期；體積小。免稅未查證。原貼文為日文、非業配個人分享。",
+                            "url": "https://www.threads.com/@saaaki___life/post/DhW8E-HElUA",
+                            "imgs": [
+                                    "img/picks/20261225-cocoris-sand-cookie-1.svg",
+                                    "img/picks/20261225-cocoris-sand-cookie-2.svg"
+                            ]
+                    },
+                    {
+                            "cat": "好買",
+                            "tag": "日本限定",
+                            "title": "岡田謹製茶織屋「茶織サンドほうじ茶」東京車站單店限定",
+                            "area": "岡田謹製茶織屋 東京ギフトパレット店（東京車站八重洲北口改札外）",
+                            "source": "Threads",
+                            "why": "12/18 新上市、只有這間店賣的焙茶甜點：茶葉沙布列夾厚焙茶生巧克力磚；原貼文說焙茶控會很滿足。適合買回飯店當晚分食的東京限定記憶點。",
+                            "when": "2026/12/18 起數量限定販售，每日13:00與19:00兩段開賣（查證）；店平日9:30–20:30、週末假日9:00–20:30",
+                            "price": "4入 ¥1,728（含稅，官方查證）；台灣價未查證，不宣稱超值",
+                            "transport": "JR上野到東京站約5分鐘，八重洲北口出改札即達",
+                            "fit": "1/22 有樂町一帶13:00或19:00場次順路；不要排回程當天（期限短）",
+                            "note": "賞味期限很短，原貼文說買的隔天到期，不適合帶回台灣送禮；數量限定、賣完就沒。免稅未查證。原貼文為日文。",
+                            "url": "https://www.threads.com/@ginjamhahaha/post/DhU3JjPm6Rd",
+                            "imgs": [
+                                    "img/picks/20261225-chaori-sando-hojicha-1.svg"
+                            ]
+                    },
+                    {
+                            "cat": "好買",
+                            "tag": "超值",
+                            "title": "バタースコッチバーガー（Lawson限定奶油蘇格蘭漢堡餅乾）",
+                            "area": "全國 Lawson（住宿周邊就有）",
+                            "source": "Facebook",
+                            "why": "東京車站人氣品牌 CAPTAIN SWEETS BURGER 與 Lawson 聯名，奶油餅乾夾厚奶油巧克力、鮮奶油巧克力與奶油蘇格蘭焦糖，做成小漢堡造型；原貼文說蝦皮代購一包約NT$138、日本買便宜很多。更正原貼文：不是 GODIVA、也不是起司漢堡。",
+                            "when": "2026/10/27 起 Lawson 限定販售（查證）；2027年1月可能已下架，看到先買",
+                            "price": "2入 ¥298（含稅，官方查證；原貼文寫¥305）；台灣代購價為原貼文說法、未獨立查證",
+                            "transport": "住宿周邊 Lawson 步行可達，不用專程",
+                            "fit": "任一天回飯店路上買來當宵夜或伴手禮",
+                            "note": "個包裝2入、體積小好帶；賞味期限買時看包裝。便利商店無免稅。非業配個人分享。",
+                            "url": "https://www.facebook.com/djanday/posts/pfbid03uRSTtTqxF1Mqm6skSn7s6KsCLRTH31QeCNfjMvCZHVuPYX6eWxWDRDMaxAsed5tl",
+                            "imgs": [
+                                    "img/picks/20261225-butterscotch-burger-1.svg"
+                            ]
+                    }
+            ]
+    },
     {
             "date": "2026-12-24",
             "items": [

@@ -3,8 +3,113 @@
 // transport、fit、note、url（原貼文）、imgs（1~2 張真實照片，img/picks/ 下 SVG）、tabelog（{score, count, url}，餐廳才填）。
 // 內容公開存放，只寫公開資訊，不寫家人私人資料。
 window.PICKS = {
-  updated: "2026-12-24",
+  updated: "2026-12-25",
   days: [
+    {
+            "date": "2026-12-25",
+            "items": [
+                    {
+                            "cat": "活動",
+                            "title": "東京電競節 2027（TOKYO eスポーツフェスタ，免費入場）",
+                            "area": "東京國際論壇（千代田區丸之內3-5-1，有樂町站旁）",
+                            "source": "Facebook",
+                            "why": "第8屆，6項賽事決賽（eFootball、跑車浪漫旅7、Street Fighter 6、太鼓達人、Puzzle & Dragons、魔法氣泡）加體驗攤位與產業展覽，主打從兒童到高齡都能玩；學生會喜歡，全家可分組逛、室內不怕冷。",
+                            "when": "2027/1/22–1/24；一般開放日 1/23–1/24 10:00–18:00（1/22 為商務日、需事前登錄，查證）",
+                            "price": "免費入場、開放日免事前登錄（查證）",
+                            "transport": "上野搭 JR 山手線／京濱東北線到有樂町約10分鐘，步行約1–5分鐘",
+                            "fit": "1/24 上野行程後下午，或 1/23 池袋回程順路；1/22 商務日不建議",
+                            "note": "週末人潮可能多，長輩可找座位休息、不要久站看決賽；各企劃時間出發前查官方節目表。",
+                            "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0uz76j9fJrYxuqku1SBsbsiRJvTWBuWMGU611kaZBF5HCwYmiXsA6rhKPLG2gvhRl&id=61590450089120",
+                            "imgs": [
+                                    "img/picks/20261225-tokyo-esports-festa-1.svg",
+                                    "img/picks/20261225-tokyo-esports-festa-2.svg"
+                            ]
+                    },
+                    {
+                            "cat": "活動",
+                            "title": "GUNDAM FIGURE EXHIBITION 2027（秋葉原魂商店鋼彈模型展）",
+                            "area": "TAMASHII NATIONS STORE TOKYO（秋葉原，JR秋葉原站電氣街口步行約1分鐘）",
+                            "source": "Facebook",
+                            "why": "12/24 剛公布會期：歷代到最新鋼彈模型一堂展出，還有 2027/1/15 上映新電影《機動戰士鋼彈 SEED FREEDOM ZERO》相關展示；喜歡模型的家人會很有感，離住宿近、可短逛。",
+                            "when": "2027/1/15–4/19（查證）；店舖營業時間出發前再核對",
+                            "price": "入場費未查證（官方只公布會期概要），出發前查官方頁",
+                            "transport": "上野搭 JR 到秋葉原約5分鐘",
+                            "fit": "1/22 有樂町一帶前後，或 1/24 上野日順路秋葉原；不用專程半天",
+                            "note": "展示細節尚未公布；熱門商品可能限購或缺貨，不要為了買模型排長隊拖慢全家行程，可分組行動。",
+                            "url": "https://www.facebook.com/groups/732892988789730/permalink/1506490944763260/",
+                            "imgs": [
+                                    "img/picks/20261225-gundam-figure-exhibition-1.svg"
+                            ]
+                    },
+                    {
+                            "cat": "活動",
+                            "title": "第2回 Bonbon Drop Seal POP UP（立體貼紙快閃・新宿場）",
+                            "area": "新宿マルイ 本館7F 活動空間（新宿三丁目站旁）",
+                            "source": "Threads",
+                            "why": "日本超人氣立體果凍貼紙約300種新舊款加吊飾，含三麗鷗、迪士尼、吉伊卡哇等角色款；學生挑貼紙交換、送同學都合適。注意上野場是2027年3月底、有樂町場4月底，這趟只有新宿場對得上。",
+                            "when": "新宿場 2027/1/15–1/31，11:00–19:00（最後入場18:30，查證）",
+                            "price": "入場與貼紙單價未查證；購買限制查證為每種1點、合計12點等（以官方公告為準）",
+                            "transport": "上野到新宿約25分鐘（JR山手線），再步行約5分鐘",
+                            "fit": "1/24 晚上新宿夜景同趟；或任一天傍晚",
+                            "note": "全場次事前抽選／預約制，申請期間與方式尚未查證，要先看官方特設頁、不能直接衝現場；沒抽中就跳過。原貼文為日文。",
+                            "url": "https://www.threads.com/@michinokumogu/post/DhOnLWNjIJ8",
+                            "imgs": [
+                                    "img/picks/20261225-bonbon-drop-popup-1.svg",
+                                    "img/picks/20261225-bonbon-drop-popup-2.svg"
+                            ]
+                    },
+                    {
+                            "cat": "活動",
+                            "title": "2027 手作自行車展（ハンドメイドバイシクル展，免費）",
+                            "area": "科學技術館1F（千代田區北之丸公園2-1，九段下／竹橋站步行約7分鐘）",
+                            "source": "Threads",
+                            "why": "日本國內最大級訂製手作自行車展，職人車架、零件與講座；對應許願清單的東京騎腳踏車，室內看車不怕冷，皇居北之丸公園旁可順路散步。",
+                            "when": "2027/1/23 10:00–16:50、1/24 9:30–16:30（查證）",
+                            "price": "入場免費（查證）",
+                            "transport": "上野出發約20–25分鐘（地鐵到九段下或竹橋）",
+                            "fit": "1/24 上野東照宮後下午短逛；1/23 池袋日較趕，不優先",
+                            "note": "偏職人／車迷向，全家興趣不一可分組或只停留30–60分鐘；北之丸公園步行量留意長輩。原貼文為日文。",
+                            "url": "https://www.threads.com/@todabashicycleworks/post/DhW8ZmXkiUZ",
+                            "imgs": [
+                                    "img/picks/20261225-handmade-bicycle-1.svg",
+                                    "img/picks/20261225-handmade-bicycle-2.svg"
+                            ]
+                    },
+                    {
+                            "cat": "好吃",
+                            "title": "Ikoi.（藏前／鳥越老屋咖啡＋古道具）",
+                            "area": "台東區鳥越1-17-7（新御徒町／藏前一帶）",
+                            "source": "Facebook",
+                            "why": "老屋改建，一樓古道具、二樓咖啡；原貼文推薦蔬菜咖哩（香濃微辣）與楓糖雞蛋吐司，鹹甜都好。無牛肉資訊未查證、點餐前確認；Tabelog 店家頁未查證到，不附評分。座位與5人適不適合未查證，適合分組小逛。",
+                            "when": "營業時間說法不一（有11:00–16:00、週三四休的資料），未查證，去前看店家 Instagram",
+                            "price": "約 ¥1,000–2,000（第三方資料，未查證）",
+                            "transport": "住宿一帶步行約15分鐘，或地鐵到新御徒町／藏前再步行",
+                            "fit": "1/24 上野日順路，或 1/22 白天；1/20 淺草日若週三休息就不要排",
+                            "note": "小店、老屋樓梯留意長輩；不要全家5人硬擠，分組或外帶較穩。",
+                            "url": "https://www.facebook.com/AlmaAlma/posts/pfbid076K9FJJzAYGRXjsJYfULzjmtrEFXiZ24yZTLBuPEyt4nE1EfJNgFhfQd5kh6izq2l",
+                            "imgs": [
+                                    "img/picks/20261225-ikoi-kuramae-1.svg"
+                            ]
+                    },
+                    {
+                            "cat": "好吃",
+                            "title": "菓子屋シノノメ（藏前人氣焼菓子・外帶）",
+                            "area": "台東區藏前4-31-11 1F（藏前站步行約5分鐘）",
+                            "source": "Facebook",
+                            "why": "藏前代表性焼菓子店，磅蛋糕、瑪德蓮、司康、餅乾約20–30種，包裝有質感、適合當伴手禮或回飯店宵夜；無牛肉問題。Tabelog 評分未查證到，不附評分；外帶店不用煩惱5人座位。",
+                            "when": "12:00–19:00（官方商店頁查證；定休說法不一，去前核對）",
+                            "price": "單品價格未查證",
+                            "transport": "上野出發約15分鐘（地鐵或步行到藏前）",
+                            "fit": "1/20 淺草日下午順路藏前，或 1/24 上野日",
+                            "note": "熱門時段可能排隊、熱門品下午售完；有資料說只收現金，備好現金。原貼文同篇另介紹藏前選物店，可一起逛。",
+                            "url": "https://www.facebook.com/AlmaAlma/posts/pfbid076K9FJJzAYGRXjsJYfULzjmtrEFXiZ24yZTLBuPEyt4nE1EfJNgFhfQd5kh6izq2l",
+                            "imgs": [
+                                    "img/picks/20261225-kashiya-shinonome-1.svg",
+                                    "img/picks/20261225-kashiya-shinonome-2.svg"
+                            ]
+                    }
+            ]
+    },
     {
             "date": "2026-12-24",
             "items": [
