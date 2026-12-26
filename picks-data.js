@@ -3,8 +3,107 @@
 // transport、fit、note、url（原貼文）、imgs（1~2 張真實照片，img/picks/ 下 SVG）、tabelog（{score, count, url}，餐廳才填）。
 // 內容公開存放，只寫公開資訊，不寫家人私人資料。
 window.PICKS = {
-  updated: "2026-12-25",
+  updated: "2026-12-26",
   days: [
+    {
+            "date": "2026-12-26",
+            "items": [
+                    {
+                            "cat": "活動",
+                            "title": "ちいかわパーク 情人節企劃（池袋・期間限定）",
+                            "area": "池袋 Sunshine City Annex B1F・1F（東池袋3-3-5）",
+                            "source": "Threads",
+                            "why": "2027/1/14–2/14 情人節限定衣裝角色見面會（隨機最多2位）、園區限定愛心巧克力脆餅與鑰匙圈3入組，SNS 投稿送隨機貼紙。學生與喜歡可愛角色的家人會很有感，室內不怕冷。",
+                            "when": "2027/1/14–2/14；1月10:00–19:00（最後入場17:40，查證）",
+                            "price": "入場大人¥3,500、國高中生¥2,800（查證）；愛心巧克力脆餅10入¥1,200、鑰匙圈3入¥2,100",
+                            "transport": "上野搭 JR 山手線到池袋約15分鐘，再步行約10分鐘到 Sunshine City",
+                            "fit": "1/23 池袋日順路；需事先買指定日時票，決定要去就提早訂",
+                            "note": "入場需事先在 Asoview 買指定日時票、售完無當日票、不可改期退票；園內只收非現金。5人全入場約¥16,100（大人3＋學生2），也可分組只讓想去的人進。原貼文為日文。",
+                            "url": "https://www.threads.com/@chiikawa0429a/post/DhSDopokTA-",
+                            "imgs": [
+                                    "img/picks/20261226-chiikawa-park-valentine-1.svg",
+                                    "img/picks/20261226-chiikawa-park-valentine-2.svg"
+                            ]
+                    },
+                    {
+                            "cat": "好吃",
+                            "title": "餃子の王さま 淺草（餃子百名店）",
+                            "area": "淺草1-30-8（淺草站步行約5分鐘）",
+                            "source": "Facebook",
+                            "why": "1954年老店、Tabelog 餃子百名店多次入選。招牌王さまの餃子¥540（貼文菜單價）以蔬菜為主、多汁不膩，全家含不吃牛的成員都能吃；另有炒飯¥980、拉麵¥780、湯麵¥930。",
+                            "when": "平日11:15–14:30／16:00–20:00，週六日11:15–20:00，週二休（Tabelog查證）",
+                            "price": "餃子¥540起，人均約¥1,000–1,999（Tabelog）",
+                            "transport": "上野搭銀座線到淺草約5分鐘，步行約5分鐘",
+                            "fit": "1/20 淺草日當小吃或輕食備案（午餐已排壽喜燒，可下午分食一盤）",
+                            "note": "31席、不接受訂位，熱門時段排隊；5人可能要分桌。非牛選擇多。",
+                            "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02seLLd77aQUvE9GgtcoXtp63FiJMHKJwZanycpFVVj8seCnZYqet5sx7M6hX6YaGEl&id=61586487786648",
+                            "imgs": [
+                                    "img/picks/20261226-gyoza-no-osama-1.svg",
+                                    "img/picks/20261226-gyoza-no-osama-2.svg"
+                            ],
+                            "tabelog": {
+                                    "score": 3.49,
+                                    "count": 2633,
+                                    "url": "https://tabelog.com/tokyo/A1311/A131102/13016814/"
+                            }
+                    },
+                    {
+                            "cat": "好吃",
+                            "title": "日比谷 林屋新兵衛「和もんぶらん 抹茶」",
+                            "area": "有樂町・東京 Midtown 日比谷2F",
+                            "source": "Threads",
+                            "why": "京都老茶舗的抹茶蒙布朗：現擠濃抹茶奶油裡藏栗子巴伐利亞，附抹茶冰淇淋，原貼文說抹茶濃郁、單品¥2,530。喜歡抹茶的學生必看，店內可坐下休息、適合長輩。",
+                            "when": "11:00–22:00（L.O.21:00，查證；冬季限定甜點，2027年供應期間未查證）",
+                            "price": "和もんぶらん單品¥2,530（原貼文）；茶套餐價格未查證",
+                            "transport": "上野搭 JR 到有樂町約10分鐘，步行約5分鐘",
+                            "fit": "1/28 原神 SHOP（有樂町）前後，或1/22有樂町一帶順路下午茶",
+                            "note": "冬季限定、數量有限，1月可能已下架或售完，去前查官方；週末可能排隊。Tabelog評論數未查證。原貼文為英文。",
+                            "url": "https://www.threads.com/@citynomix/post/DhWyDKZjnVl",
+                            "imgs": [
+                                    "img/picks/20261226-hayashiya-shinbei-1.svg",
+                                    "img/picks/20261226-hayashiya-shinbei-2.svg"
+                            ],
+                            "tabelog": {
+                                    "score": 3.6,
+                                    "count": 0,
+                                    "url": "https://www.lavietaste.com/en/restaurant/5317"
+                            }
+                    },
+                    {
+                            "cat": "好吃",
+                            "title": "川越喜多院「厄除けだんご ふかの」",
+                            "area": "川越市小仙波町1-20-1 喜多院境內",
+                            "source": "Threads",
+                            "why": "喜多院境內現烤醬油糰子，參拜順路邊走邊吃；冬天配甘酒暖身。5人分食剛好，不佔正餐胃口。",
+                            "when": "喜多院冬季平日9:00–16:00（最後入場前30分鐘）；攤位營業時間未查證",
+                            "price": "厄除糰子3串¥400、甘酒¥400（2026/12部落格查證）",
+                            "transport": "1/27 川越日行程內，本川越站步行約15分鐘到喜多院",
+                            "fit": "1/27 川越日排喜多院時順路",
+                            "note": "喜多院付費參觀區大人¥400；糰子攤可能提早賣完。步行量請配合長輩節奏。原貼文為日文。",
+                            "url": "https://www.threads.com/@yeti_rainman/post/DhP24Uimi3U",
+                            "imgs": [
+                                    "img/picks/20261226-kitain-yakuyoke-dango-1.svg",
+                                    "img/picks/20261226-kitain-yakuyoke-dango-2.svg"
+                            ]
+                    },
+                    {
+                            "cat": "好吃",
+                            "title": "Mr.Bakeman Bake & coffee（押上・草莓維多利亞蛋糕）",
+                            "area": "墨田區業平4-18-16（押上站步行約3–5分鐘，晴空塔旁）",
+                            "source": "Threads",
+                            "why": "原貼文的草莓維多利亞海綿蛋糕配拿鐵，河邊歐風烘焙咖啡店，招牌還有可麗露與法式吐司。離淺草／晴空塔近，可當休息站。",
+                            "when": "週三至週日營業、週一週二休；時間說法不一（8:30–17:00／11:00–17:30），去前查官方IG",
+                            "price": "草莓蛋糕價格未查證",
+                            "transport": "上野搭都營淺草線／銀座線轉乘到押上約15分鐘",
+                            "fit": "1/20 淺草日延伸到晴空塔一帶時順路（週三有開）",
+                            "note": "季節水果品項會換，1月草莓季機會高但不保證有同款；Tabelog評分未查證。原貼文為日文。",
+                            "url": "https://www.threads.com/@hisashii_k20/post/DhaTZi2oyhb",
+                            "imgs": [
+                                    "img/picks/20261226-mr-bakeman-1.svg"
+                            ]
+                    }
+            ]
+    },
     {
             "date": "2026-12-25",
             "items": [

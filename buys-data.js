@@ -3,8 +3,67 @@
 // source（Facebook/Threads）、why、when（販售期間）、price、transport、fit、note、url（原貼文）、imgs（1~2 張真實照片，img/picks/ 下 SVG）。
 // 內容公開存放，只寫公開資訊，不寫家人私人資料。
 window.PICKS = {
-  updated: "2026-12-25",
+  updated: "2026-12-26",
   days: [
+    {
+            "date": "2026-12-26",
+            "items": [
+                    {
+                            "cat": "好買",
+                            "tag": "日本限定",
+                            "title": "Cath Kidston 袋裝護手霜／身體乳（唐吉訶德限定）",
+                            "area": "全國唐吉訶德327店（淺草店順路）",
+                            "source": "Facebook",
+                            "why": "12/24剛上市的唐吉訶德限定，30ml袋裝、花卉圖案，鬱金香與英式花園2種香，護手霜與身體乳共4款。小巧好帶、適合送禮或旅行用。",
+                            "when": "2026/12/24起唐吉訶德限定販售（查證）",
+                            "price": "各¥550（含稅，查證）；台灣價未查證，不宣稱超值",
+                            "transport": "1/20淺草唐吉訶德順路；上野一帶唐吉訶德也可找",
+                            "fit": "1/20 淺草購物清單順便看",
+                            "note": "30ml可放隨身行李；免稅依店家規定、湊免稅門檻再算。原貼文為品牌宣傳（PR TIMES來源）。",
+                            "url": "https://www.facebook.com/reel/2245071523093579/",
+                            "imgs": [
+                                    "img/picks/20261226-cath-kidston-donki-1.svg",
+                                    "img/picks/20261226-cath-kidston-donki-2.svg"
+                            ]
+                    },
+                    {
+                            "cat": "好買",
+                            "tag": "必買",
+                            "title": "小林製藥 のどぬーるぬれマスク 就寢用（加濕口罩）",
+                            "area": "唐吉訶德／藥妝店（上野・淺草皆可）",
+                            "source": "Facebook",
+                            "why": "原貼文冬季喉嚨保養三寶之一：口罩內加濕濾片，睡覺時保持喉嚨濕潤。東京1月乾冷、飯店暖氣房，長輩與全家都用得上，一盒3組。",
+                            "when": "常設商品，冬季熱門品可能缺貨",
+                            "price": "希望售價¥458（含稅）、店頭約¥398起（查證）；台灣價未查證，不宣稱超值",
+                            "transport": "住宿附近藥妝店或1/20淺草唐吉訶德順路",
+                            "fit": "抵達東京第一天就買來用，多買幾盒帶回台灣",
+                            "note": "非藥品、是加濕口罩；體積小。免稅依店家門檻。原貼文為個人推薦、業配與否未查證。",
+                            "url": "https://www.facebook.com/reel/2607578449738271/",
+                            "imgs": [
+                                    "img/picks/20261226-nodonuru-mask-1.svg",
+                                    "img/picks/20261226-nodonuru-mask-2.svg"
+                            ]
+                    },
+                    {
+                            "cat": "好買",
+                            "tag": "必買",
+                            "title": "CANMAKE Creamy Touch Liner 眼線膠筆",
+                            "area": "唐吉訶德／藥妝店（上野・淺草皆可）",
+                            "source": "Threads",
+                            "why": "原貼文藥妝三寶之一：1.5mm極細膠筆、滑順不暈、多色可選，說每次來日本都補貨。適合想買平價彩妝的家人或送禮。",
+                            "when": "常設商品",
+                            "price": "¥715（含稅，查證）；原貼文說約NT$145，台灣正式售價未查證，不宣稱超值",
+                            "transport": "住宿附近藥妝店或1/20淺草唐吉訶德順路",
+                            "fit": "任一天藥妝購物順便買",
+                            "note": "旋出式筆芯轉出後收不回，試色時小心；體積極小。免稅依店家門檻。原貼文為個人推薦、業配與否未查證。",
+                            "url": "https://www.threads.com/@cocowine0205/post/DhXYSgiDE3R",
+                            "imgs": [
+                                    "img/picks/20261226-canmake-liner-1.svg",
+                                    "img/picks/20261226-canmake-liner-2.svg"
+                            ]
+                    }
+            ]
+    },
     {
             "date": "2026-12-25",
             "items": [
