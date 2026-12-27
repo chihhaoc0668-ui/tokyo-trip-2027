@@ -348,7 +348,7 @@ window.PICKS = {
                   "when": "常設店，約 11:00–19:00（營業日來源不一，出發前再核對）",
                   "price": "單顆 ¥140、8 入盒 ¥1,123、12 入盒 ¥1,685、丸之內限定 5 入袋 ¥810（官方價查證）；台灣價未查證",
                   "transport": "上野出發約 15 分鐘到有樂町，步行約 5 分鐘",
-                  "fit": "1/22 有樂町一帶順路（原神 SHOP 日）",
+                  "fit": "1/23 待排日有樂町一帶順路，或任一天經過東京車站時買",
                   "note": "焦糖約可放 1 個月（評論說法，以包裝為準）；熱門口味中午前可能售完。免稅未查證。",
                   "url": "https://www.threads.com/@xuqingqing607/post/DhC9SfakREB",
                   "imgs": ["img/picks/20261221-number-sugar-1.svg", "img/picks/20261221-number-sugar-2.svg"]
