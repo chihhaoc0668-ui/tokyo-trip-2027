@@ -1603,6 +1603,24 @@ function chacha20(key, nonce, data) {
       if (picksCard && picksCard.parentNode) picksCard.parentNode.insertBefore(bcard, picksCard.nextSibling);
     }
 
+    // Restaurants entry (added by 小豬 Muse, 2026-12-27): after daily collection.
+    if (!document.getElementById('restaurants-entry')) {
+      var rcard = document.createElement('a');
+      rcard.id = 'restaurants-entry';
+      rcard.href = 'restaurants.html';
+      rcard.style.cssText = 'display:block;margin:12px 0 4px;padding:16px 20px;border-radius:16px;' +
+        'background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);' +
+        'text-decoration:none;color:var(--ink)';
+      rcard.innerHTML = '<span style="display:block;font-size:.78rem;font-weight:700;' +
+        'letter-spacing:.18em;color:var(--vermilion)">餐廳收集 · TABELOG</span>' +
+        '<span style="display:block;font-family:\'Noto Serif TC\',serif;font-weight:900;' +
+        'font-size:1.25rem;margin:2px 0">餐廳清單與評分 →</span>' +
+        '<span style="display:block;color:var(--muted);font-size:.94rem">' +
+        '已排入、備案與收藏的餐廳，依 Tabelog 分數排序，附照片與店家連結。</span>';
+      var buysCard = document.getElementById('buys-entry');
+      if (buysCard && buysCard.parentNode) buysCard.parentNode.insertBefore(rcard, buysCard.nextSibling);
+    }
+
     var el = document.getElementById('countdown');
     if (el) {
       var depart = new Date(2027, 0, 19);
