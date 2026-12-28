@@ -3,8 +3,49 @@
 // source（Facebook/Threads）、why、when（販售期間）、price、transport、fit、note、url（原貼文）、imgs（1~2 張真實照片，img/picks/ 下 SVG）。
 // 內容公開存放，只寫公開資訊，不寫家人私人資料。
 window.PICKS = {
-  updated: "2026-12-27",
+  updated: "2026-12-28",
   days: [
+    {
+      "date": "2026-12-28",
+      "items": [
+        {
+          "cat": "好買",
+          "tag": "必買",
+          "title": "2026日本女生票選第一名開架美妝清單（藥妝店一次買齊）",
+          "area": "上野／阿美橫町藥妝店（松本清、杉藥局、唐吉訶德等）",
+          "source": "Threads",
+          "why": "貼文整理10樣票選第一名：CEZANNE單色眼影01¥440、腮紅01¥550、打亮01¥693、CANMAKE棉花糖蜜粉餅MO¥1,034、ORBIS護髮乳¥1,320、KATE怪獸唇膏03¥1,540、Melano CC Premium美容液¥1,628、Curél保濕乳液¥2,090、ALLIE調色UV¥2,178（CANMAKE眼線膠筆先前已收集，不重列）。單價低、體積小，適合家人自用與送禮，台灣價未查證、不宣稱超值。",
+          "when": "常態販售",
+          "price": "¥440–2,178（原貼文價）",
+          "transport": "1/24阿美橫町藥妝主力日順路；1/20唐吉訶德也可先看",
+          "fit": "1/24 上野藥妝採買時照清單挑，搭配藥妝優惠券湊門檻",
+          "note": "可免稅（藥妝店滿額）；化妝品效期買時看包裝，液體乳液託運較穩。原貼文為個人整理、非官方票選證明。",
+          "url": "https://www.threads.com/@aichan.0318k/post/Dhc2GLakztr",
+          "imgs": [
+            "img/picks/20261228-drugstore-best-1.svg",
+            "img/picks/20261228-drugstore-best-2.svg"
+          ]
+        },
+        {
+          "cat": "好買",
+          "tag": "必買",
+          "title": "治一郎 年輪蛋糕（濕潤不乾・伴手禮）",
+          "area": "エキュート上野店（上野站剪票口內3F）、KITTE丸之內店（東京車站對面1F）",
+          "source": "Facebook",
+          "why": "貼文主打治一郎布丁，順帶查證年輪蛋糕：濕潤蛋香、不用配飲料，整顆4cm高¥1,580（連盒約490g）、切塊4塊¥380先試吃，布丁約¥420–490（價格說法不一）。上野站內就買得到，適合回飯店宵夜與帶回台灣送禮；台灣價未查證、不宣稱超值。",
+          "when": "常態販售",
+          "price": "年輪蛋糕¥1,580起、切塊¥380、布丁約¥420–490（查證整理）",
+          "transport": "上野站內順路；KITTE店在1/23東京站一帶順路",
+          "fit": "1/23 東京站日買KITTE店，或任一天經過上野站買切塊試吃、回程前再買整顆",
+          "note": "年輪蛋糕賞味期限約12天（查證），買整顆注意回台日期；布丁冷藏當天吃。站內店需進剪票口，免稅未查證。",
+          "url": "https://www.facebook.com/windsuzuki/posts/pfbid02uMHBkRph2YTme4GP4eQyLgudb7npB1XkP1YeXifNFMvqD1BtNsHu4xWxuXw62Afzl",
+          "imgs": [
+            "img/picks/20261228-jiichiro-1.svg",
+            "img/picks/20261228-jiichiro-2.svg"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "items": [

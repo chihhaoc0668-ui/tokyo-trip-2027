@@ -3,8 +3,79 @@
 // transport、fit、note、url（原貼文）、imgs（1~2 張真實照片，img/picks/ 下 SVG）、tabelog（{score, count, url}，餐廳才填）。
 // 內容公開存放，只寫公開資訊，不寫家人私人資料。
 window.PICKS = {
-  updated: "2026-12-27",
+  updated: "2026-12-28",
   days: [
+    {
+      "date": "2026-12-28",
+      "items": [
+        {
+          "cat": "好吃",
+          "title": "洋食 黒船亭（上野・1902年創業洋食老店）",
+          "area": "上野2-13-13 キクヤビル4F（JR上野站不忍口步行約4分鐘）",
+          "source": "Facebook（日文貼文）",
+          "why": "Tabelog 3.65（1,417人，洋食EAST百名店2025；店家頁連結未查證）。招牌多蜜醬燉牛肉與牛肉燴飯，醬汁熬煮一週以上；不吃牛的成員可點蝦雞蛋包飯（約¥2,200–2,700，價格說法不一）、炸蝦或海鮮焗烤，多數菜可半份，適合5人分食、長輩坐著慢慢吃。",
+          "when": "週二–五11:30–15:30／17:00–21:45，週六日11:30–21:45，週一休（查證）",
+          "price": "午餐約¥3,000–3,999、晚餐約¥5,000–5,999（Tabelog）；蛋包飯約¥2,200起",
+          "transport": "住宿步行約10分鐘",
+          "fit": "1/24 上野日午餐或晚餐候選；或任一晚回上野後",
+          "note": "40席左右、熱門，建議先訂位；午餐90分鐘制。牛肉招牌與非牛菜分開點，蛋包飯內餡為蝦與雞（查證）。",
+          "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02WKrnFSZem8eAbHaVfihjotYWeZ8xLqnH2ehMgA1UzSx9BxHKLJq7ekgayoouXeHpl&id=61586487786648",
+          "imgs": [
+            "img/picks/20261228-kurofune-tei-1.svg"
+          ]
+        },
+        {
+          "cat": "好吃",
+          "title": "珍々軒（上野阿美橫町高架下・町中華炒飯餃子）",
+          "area": "上野6-12-2（京成上野站步行約2分鐘）",
+          "source": "Threads（日文貼文）",
+          "why": "1948年町中華，名物黃金炒飯¥850（附湯）與大顆餃子¥600（原貼文價），另有湯麵；Tabelog約3.49（第三方鏡像查證，評論數與店家頁連結未查證）。豬肉餃子炒飯、無牛肉，離住宿近、便宜快速。",
+          "when": "約10:00–23:00，週一休（說法不一，去前核對）",
+          "price": "炒飯¥850、餃子¥600（原貼文）；人均約¥1,000–1,999",
+          "transport": "住宿步行約10分鐘",
+          "fit": "1/24 上野／阿美橫町日輕食，或任一晚宵夜備案",
+          "note": "不能訂位、開店不久就排隊，5人可能分桌；全席可吸菸、只收現金（查證），帶長輩學生建議避開尖峰、介意菸味就跳過。",
+          "url": "https://www.threads.com/@chozetuinuwanko/post/Dhc5Ilao3XH",
+          "imgs": [
+            "img/picks/20261228-chinchinken-1.svg",
+            "img/picks/20261228-chinchinken-2.svg"
+          ]
+        },
+        {
+          "cat": "好吃",
+          "title": "金箔屋 卯兵衛（淺草・金銀箔霜淇淋）",
+          "area": "淺草1-31-8（淺草寺旁）",
+          "source": "Facebook",
+          "why": "金箔專門店的記憶點甜點：金銀よくばりそふと金箔銀箔各整片覆上¥1,000，另有金箔糰子¥700、冬天熱金箔紅豆湯與可可各¥600（查證）。拍照效果強，5人分食1–2支試味道剛好；Tabelog評分未查證到。",
+          "when": "10:00–18:00，週二休（查證）",
+          "price": "金銀霜淇淋¥1,000、金箔糰子¥700、熱紅豆湯／可可¥600",
+          "transport": "上野搭銀座線到淺草約5分鐘，步行約5分鐘",
+          "fit": "1/20 淺草日參拜後順路小吃（週三有開）",
+          "note": "金箔本身無味、吃的是視覺與奶香；冬天怕冷可改熱紅豆湯。店內另有金招財貓等緣起物伴手禮。",
+          "url": "https://www.facebook.com/li.xing.hong.2025/posts/pfbid0LmBTaqtHKs7ehxLx2CPVLMc2PQk9BN6fuRiSVZvkosY8cVzKH747Mu6cN5BkjBxLl",
+          "imgs": [
+            "img/picks/20261228-kimpakuya-uhei-1.svg"
+          ]
+        },
+        {
+          "cat": "活動",
+          "title": "優惠情報｜2027購物券新三張：Alpen／西武池袋／成田機場免稅店",
+          "area": "Alpen系列（新宿Alpen TOKYO等）、西武池袋本店、成田機場Fa-So-La／ANA DUTY FREE",
+          "source": "Facebook",
+          "why": "補LikeJapan清單外的新券：①Alpen／SPORTS DEPO／Alpen Outdoors滿¥5,500享5%OFF＋退稅，至2027-12-31，結帳出示券面掃條碼、需本人護照、不可與其他折扣併用，買雪地／運動用品可用。②西武・崇光百貨9.5折＋退稅，滿¥1,000（未稅）可用、至2027-12-31，適用西武池袋本店等指定店，食品與部分品牌除外。③成田Fa-So-La免稅店5%OFF至2027-03-31、ANA DUTY FREE成田5%OFF至2027-01-31，結帳前出示、不可併用、部分商品除外。",
+          "when": "Alpen與西武至2027-12-31；Fa-So-La至2027-03-31；ANA成田至2027-01-31（券面查證，涵蓋行程）",
+          "price": "Alpen滿¥5,500折5%＋退稅；西武滿¥1,000未稅9.5折＋退稅；機場免稅店5%OFF",
+          "transport": "西武池袋在1/22池袋行程順路；Alpen TOKYO在新宿；機場券1/29回程用",
+          "fit": "哪天可用：1/22 池袋用西武券（逛西武池袋時）；雪地裝備若在新宿Alpen買用Alpen券（1/24晚上新宿夜景同趟或雪地日前）；1/29 成田機場用Fa-So-La／ANA券",
+          "note": "券圖在原貼文裡，建議先存手機；結帳前主動出示券＋護照，唐吉訶德券仍不可用截圖（即時條碼）。折扣與門檻以券面及店家公告為準，退稅依2026/11新制先付後退。",
+          "url": "https://www.facebook.com/groups/1661114367749249/permalink/2539965299864147/",
+          "imgs": [
+            "img/picks/20261228-coupon-alpen-seibu-1.svg",
+            "img/picks/20261228-coupon-alpen-seibu-2.svg"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "items": [
