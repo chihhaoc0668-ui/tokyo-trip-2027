@@ -3,8 +3,66 @@
 // source（Facebook/Threads）、why、when（販售期間）、price、transport、fit、note、url（原貼文）、imgs（1~2 張真實照片，img/picks/ 下 SVG）。
 // 內容公開存放，只寫公開資訊，不寫家人私人資料。
 window.PICKS = {
-  updated: "2026-12-26",
+  updated: "2026-12-27",
   days: [
+    {
+      "date": "2026-12-27",
+      "items": [
+        {
+          "cat": "好買",
+          "tag": "日本限定",
+          "title": "LAWSON Uchi Café × GODIVA 第二波（雙重巧克力蒙布朗等6款）",
+          "area": "全國LAWSON（住宿附近超商）",
+          "source": "Facebook",
+          "why": "12/26上市的年末第二波：雙重巧克力蒙布朗¥527、巧克力慕斯麻糬4入¥387、巧克力丹麥／手撕麵包各¥297，另有巧克力Terrine¥495、巧克力歐姆蕾¥410，12/29起再加巧克力香蕉包子¥298。超商價吃GODIVA監修甜點，巧克力控會中。",
+          "when": "2026/12/25傍晚–12/29起陸續上市，期間限定",
+          "price": "¥297–527（貼文查證）；台灣價未查證，不宣稱超值",
+          "transport": "住宿附近LAWSON步行可達",
+          "fit": "抵達東京後任一天經過LAWSON先找蒙布朗與慕斯麻糬",
+          "note": "季節限定，2027年1月下旬可能已下架、看到先買；冷藏甜點賞味期限短、當天吃。超商不可免稅。原貼文為資訊分享、非代購。",
+          "url": "https://www.facebook.com/azuma.japan.life/posts/pfbid0QwdKyXkrUAtzcGcgD3qtH6sQFMXVa7i8hneRmXKe14JPd9QvmrJ4285DjPGJYuFUl",
+          "imgs": [
+            "img/picks/20261227-lawson-godiva-1.svg",
+            "img/picks/20261227-lawson-godiva-2.svg"
+          ]
+        },
+        {
+          "cat": "好買",
+          "tag": "日本限定",
+          "title": "LuLuLun Hydra V Mask 高保濕タイプ（秋冬數量限定）",
+          "area": "松本清先行、全國藥妝店（上野・阿美橫町）",
+          "source": "Threads（日文貼文）",
+          "why": "秋冬限定的高保濕版：保留維他命配方再加水解玻尿酸，質地更濃潤，針對冬季乾燥與毛孔目立。東京1月乾冷、暖氣房，家人分著用或送禮都適合，7枚入輕薄好帶。",
+          "when": "2026/10/15松本清・Cocokara Fine先行，12/1起全國藥妝順次販售，數量限定",
+          "price": "¥880含稅／7枚（查證）；台灣價未查證，不宣稱超值",
+          "transport": "住宿附近藥妝店或1/24阿美橫町順路",
+          "fit": "1/24 阿美橫町藥妝採買時順便找；松本清可用LikeJapan券（MAX7%）湊免稅門檻",
+          "note": "與一般款同為黃色包裝、同價¥880，買時認明包裝「高保濕タイプ」字樣；數量限定、1月可能缺貨。免稅依店家規定湊門檻計算。",
+          "url": "https://www.threads.com/@haru_6241230/post/DhXpm_jIxkS",
+          "imgs": [
+            "img/picks/20261227-lululun-hydra-v-high-moisture-1.svg"
+          ]
+        },
+        {
+          "cat": "好買",
+          "tag": "必買",
+          "title": "PITAS のどトローチ ピーチ風味（貼上顎薄膜喉糖）",
+          "area": "唐吉訶德／藥妝店醫藥品區（淺草・上野）",
+          "source": "Threads",
+          "why": "貼文推薦的唐吉訶德必買之一：薄膜型喉糖貼在上顎慢慢溶，不用含著硬糖、說話睡覺都能用，桃子風味。冬季乾冷、長途飛行與雪地行程喉嚨不舒服時實用，12個入小巧不佔行李。",
+          "when": "常設商品",
+          "price": "參考¥484／12個入（通路價查證，希望售價¥633）；台灣價未查證，不宣稱超值",
+          "transport": "1/20淺草唐吉訶德或住宿附近藥妝店",
+          "fit": "1/20 淺草唐吉訶德採買清單順便找；唐吉訶德可用LikeJapan券（未稅滿¥10,000折5%起，條碼需即時出示）",
+          "note": "指定醫藥部外品，放在醫藥品區不在糖果區；學生使用前看包裝標示與年齡限制。藥品帶回台灣數量請查海關規定；免稅依店家規定。",
+          "url": "https://www.threads.com/@ms.kala_1130/post/DhW96XZASys",
+          "imgs": [
+            "img/picks/20261227-pitas-peach-1.svg",
+            "img/picks/20261227-pitas-peach-2.svg"
+          ]
+        }
+      ]
+    },
     {
             "date": "2026-12-26",
             "items": [

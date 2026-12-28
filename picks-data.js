@@ -3,8 +3,114 @@
 // transport、fit、note、url（原貼文）、imgs（1~2 張真實照片，img/picks/ 下 SVG）、tabelog（{score, count, url}，餐廳才填）。
 // 內容公開存放，只寫公開資訊，不寫家人私人資料。
 window.PICKS = {
-  updated: "2026-12-26",
+  updated: "2026-12-27",
   days: [
+    {
+      "date": "2026-12-27",
+      "items": [
+        {
+          "cat": "好吃",
+          "title": "Domremy Outlet 上野駅前店（銅板價甜點 Outlet）",
+          "area": "上野6-15-8 1F（上野站5b出口旁、丸井百貨旁）",
+          "source": "Facebook",
+          "why": "工廠直送與外觀小瑕疵甜點的 Outlet：招牌布丁¥80、傳說中的¥50甜點、千層蛋糕邊份量實在，另有抹茶捲、草莓季等期間限定。買回飯店當宵夜或隔天早餐不心疼，全家含長輩都能分食、無牛肉問題。Tabelog 3.19（20則，舊址頁面鏡像查證，現址店家頁連結未查證）。",
+          "when": "11:00–20:00、年中無休（貼文查證）",
+          "price": "布丁¥80、¥50甜點運氣款、千層蛋糕邊等約¥250上下（貼文與評論價）",
+          "transport": "住宿一帶步行約10–13分鐘到上野站前",
+          "fit": "1/24 上野日順路，或任一天回飯店前買宵夜；離住宿近、長輩不用多走",
+          "note": "部分甜點賞味期限短，拿之前看日期；想挑齊全品項建議下午早一點去，¥50甜點常缺貨。店面長條型、人多較擠；門口有免費紙盒、店內賣保冷劑，現金／信用卡／行動支付皆可（貼文）。",
+          "url": "https://www.facebook.com/finduheart/posts/pfbid02yyVu3iAyRRJtqKM98k4eS4rQCBqsoukt1bPPs3tL4kVxfecNBwoDT2UpByhaMX5Al",
+          "imgs": [
+            "img/picks/20261227-domremy-outlet-ueno-1.svg",
+            "img/picks/20261227-domremy-outlet-ueno-2.svg"
+          ]
+        },
+        {
+          "cat": "活動",
+          "title": "優惠情報｜聯邦吉鶴卡 2027 日本回饋（最高13%）",
+          "area": "台灣申辦、日本實體消費",
+          "source": "Facebook",
+          "why": "2027上半年日本實體消費3.5%無上限（需綁聯邦帳戶自扣＋登錄），Apple Pay／Google Pay再加2.5%（月上限NT$600），指定11大通路再加3%（活動上限NT$600，含7-ELEVEN、FamilyMart、LAWSON、東京迪士尼、吉伊卡哇樂園、哈利波特影城、BIC CAMERA等），聯邦信用卡新戶日本實體再加4%（上限NT$600），疊滿最高13%。",
+          "when": "2027/1/1–6/30（官方貼文查證，涵蓋行程）",
+          "price": "回饋上限：行動支付加碼NT$600/月、指定通路加碼NT$600/活動、新戶加碼NT$600/活動；3.5%基本回饋無上限（查證整理）",
+          "transport": "不適用（出發前在台灣申辦）",
+          "fit": "哪天可用：1/21 迪士尼海洋、1/28 哈利波特影城在指定通路加碼名單內；每日超商（7-ELEVEN／LAWSON／FamilyMart）也適用；1/22 池袋 BIC CAMERA 可用指定通路加碼",
+          "note": "需綁聯邦銀行帳戶自動扣繳並完成登錄才有3.5%；行動支付加碼單筆需換算NT$100以上、只限Apple Pay／Google Pay；結帳選日幣（JPY）勿選台幣DCC。申辦前先確認是否已有聯邦卡（新戶加碼資格）與核卡時間，細節以聯邦官網公告為準。",
+          "url": "https://www.facebook.com/unionbankoftaiwan/posts/pfbid0KdSBPtyZ6Et8CiHyVEyZuzHmDu8iJwLLGevX3WWcJwDtgh3DkTF3HRfdz4y3MaJFl",
+          "imgs": [
+            "img/picks/20261227-union-jihe-card-1.svg",
+            "img/picks/20261227-union-jihe-card-2.svg"
+          ]
+        },
+        {
+          "cat": "好吃",
+          "title": "銀座あけぼの 銀座本店 草莓大福（本店限定）",
+          "area": "銀座5-7-19（銀座站A1／A2出口旁）",
+          "source": "Facebook",
+          "why": "冬季限定的銀座本店限定草莓大福，大粒草莓配薄求肥與豆沙餡；貼文作者女兒覺得比台灣幾家排隊草莓大福好吃。Tabelog 3.3（533則，查證來源；店家頁連結未查證）。無牛肉、5人分食一人一顆剛好。",
+          "when": "10:00–21:00（週日・假日到20:00，查證）；草莓大福約12月中旬–4月上旬季節限定",
+          "price": "照片價籤¥432／個，現價未查證、出發前再核對",
+          "transport": "上野搭銀座線到銀座約15–20分鐘",
+          "fit": "1/23 待排日排銀座一帶時上午順路買；1/28 哈利波特後順路也可，但下午可能售完",
+          "note": "熱門時午前就售完，建議平日開店後不久去；生菓子當日食用、不能久放。可能排隊，長輩可先在附近休息、分組排隊購買。",
+          "url": "https://www.facebook.com/djanday/posts/pfbid046taXdzP7ZGYSZgcPEonWFmb7QNHFvsKfRfKFGpBN7hYCdiDKxizJ8tKd3aipzyfl",
+          "imgs": [
+            "img/picks/20261227-ginza-akebono-ichigo-daifuku-1.svg",
+            "img/picks/20261227-ginza-akebono-ichigo-daifuku-2.svg"
+          ]
+        },
+        {
+          "cat": "好吃",
+          "title": "NATURAL CREPE 上野丸井店（草莓鮮奶油可麗餅）",
+          "area": "上野6-15-1 上野丸井1F",
+          "source": "Facebook",
+          "why": "貼文草莓鮮奶油可麗餅看起來料多皮薄；餅皮可選牛奶或有機豆乳（+¥55），另有上野店限定熊貓可麗餅。Tabelog 3.16（20則，查證）。甜鹹都有（鹹款有雞肉沙拉），不吃牛的成員也OK。",
+          "when": "週一–六11:00–21:00、週日・假日11:00–20:30（查證，出發前再核對）",
+          "price": "草莓鮮奶油約¥550、熊貓可麗餅¥650（評論價）",
+          "transport": "住宿一帶步行約10分鐘",
+          "fit": "1/24 上野日或任一晚回飯店前當甜點；就在上野站前、不用特地跑",
+          "note": "現點現做需等幾分鐘，內用座位不多、假日下午較擠；5人可分食2–3份試口味。",
+          "url": "https://www.facebook.com/li.xing.hong.2025/posts/pfbid02T2XEhtzJacU3UTZVX9ZvuaH89aoW6Q5dKcjSTGK5i7FhGUc1RW76HLQ3LFJvRSbfl",
+          "imgs": [
+            "img/picks/20261227-natural-crepe-ueno-1.svg",
+            "img/picks/20261227-natural-crepe-ueno-2.svg"
+          ]
+        },
+        {
+          "cat": "活動",
+          "title": "原神 CAFE 新商品情報｜空／熒 絲巾緞帶",
+          "area": "有樂町丸井3F（原神CAFE／SHOP）",
+          "source": "Threads",
+          "why": "原神CAFE商品新資訊：絲巾緞帶有空（黃色）與熒（淺藍）兩款，雙子配色紋樣、不細看不像遊戲周邊，可綁包包日常使用，適合當紀念品或送禮。",
+          "when": "原神CAFE 2027/1/20開幕（查證）",
+          "price": "未查證",
+          "transport": "上野搭JR到有樂町約15分鐘",
+          "fit": "僅作商品情報收藏（目前未排入行程）；若之後想買再確認販售區與方式",
+          "note": "本則只補新商品情報；商品販售區與價格未查證。",
+          "url": "https://www.threads.com/@boto_acg/post/DhKNTgykbxn",
+          "imgs": [
+            "img/picks/20261227-genshin-cafe-scarf-ribbon-1.svg"
+          ]
+        },
+        {
+          "cat": "好吃",
+          "title": "くらづくり本舗 川越餅（川越老舖和菓子）",
+          "area": "川越市幸町2-16 一番街店（藏造老街）",
+          "source": "Facebook（日文貼文）",
+          "why": "1887年創業的川越和菓子老舖，川越餅是Q彈麻糬包滿粒餡紅豆的樸素銘菓，配熱茶適合長輩；同店招牌福蔵（9入¥2,000參考價）也可當伴手禮。Tabelog評分未查證。",
+          "when": "一番街店10:00–18:00（查證）",
+          "price": "川越餅價格未查證；福蔵9入約¥2,000（參考價）",
+          "transport": "上野出發到川越約1小時（1/27當天行程內，藏造老街順路）",
+          "fit": "1/27 川越日逛藏造老街時順路買來分食或當伴手禮",
+          "note": "麻糬類賞味期限買時確認、當天吃最Q；長輩分食小口慢嚼。",
+          "url": "https://www.facebook.com/yoshikazu.kashima/posts/pfbid02ij7dfGgweUCtPvUCZPuKYFtjjxZsEdW9je5LQbDaDupCzFyV4mqvB3PpoC9z6adbl",
+          "imgs": [
+            "img/picks/20261227-kurazukuri-kawagoe-mochi-1.svg",
+            "img/picks/20261227-kurazukuri-kawagoe-mochi-2.svg"
+          ]
+        }
+      ]
+    },
     {
             "date": "2026-12-26",
             "items": [
