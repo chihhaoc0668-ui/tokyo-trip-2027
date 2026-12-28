@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>討論區｜2027 東京自助</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f6f8;--card:#fff;--ink:#1c2430;--mut:#5c6878;--red:#c1272d;--red2:#8f1d22;--indigo:#23406b;--gold:#b8862b;--line:#dde3ea;--chip:#fdecec}
+@media(prefers-color-scheme:dark){:root{--bg:#12161d;--card:#1b212c;--ink:#eef2f7;--mut:#a7b2c2;--red:#e05257;--red2:#ff8a8e;--indigo:#8fb0dd;--gold:#d9a84e;--line:#2c3544;--chip:#352126}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC",system-ui,sans-serif;line-height:1.65;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+img{max-width:100%;display:block}
+.hero{position:relative}
+.hero img{width:100%;height:min(62vh,520px);object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,14,22,.82),rgba(10,14,22,.05) 55%)}
+.hero-txt{position:absolute;z-index:1;left:0;right:0;bottom:0;padding:28px 20px;color:#fff;max-width:980px;margin:auto}
+.date{display:inline-block;background:var(--red);color:#fff;font-weight:900;padding:4px 12px;border-radius:999px;font-size:.9rem}
+h1{font-family:"Noto Serif TC",serif;font-size:clamp(2rem,6vw,3.4rem);margin:.35em 0 .15em;line-height:1.2}
+.hero-txt p{margin:0;opacity:.92}
+.wrap{max-width:980px;margin:auto;padding:20px 16px 48px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:-6px 0 8px}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.fact b{display:block;font-size:1.05rem}.fact span{color:var(--mut);font-size:.88rem}
+h2{font-family:"Noto Serif TC",serif;font-size:1.55rem;margin:34px 0 6px}
+.sub{color:var(--mut);margin:0 0 16px}
+.tl{position:relative;margin-left:8px;padding-left:26px;border-left:3px solid var(--line)}
+.stop{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:0 0 14px}
+.stop::before{content:"";position:absolute;left:-37px;top:22px;width:15px;height:15px;border-radius:50%;background:var(--red);border:3px solid var(--bg)}
+.time{font-weight:900;color:var(--red);font-variant-numeric:tabular-nums}
+.stop h3{margin:2px 0 4px;font-size:1.15rem}
+.stop p{margin:4px 0;color:var(--mut)}
+.tag{display:inline-block;background:var(--chip);color:var(--red2);border-radius:999px;padding:1px 10px;font-size:.8rem;font-weight:700;margin-left:6px;vertical-align:2px}
+.stop img{border-radius:12px;margin-top:12px;width:100%;height:240px;object-fit:cover}
+.addr{font-size:.9rem}
+.copy{margin-top:8px;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:8px 16px;min-height:38px;font:inherit;font-weight:700;cursor:pointer}
+.copy:active{transform:scale(.98)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.card img{width:100%;height:190px;object-fit:cover}
+.card .in{padding:16px 18px}.card h3{margin:0 0 4px}.card p{margin:4px 0;color:var(--mut)}
+.price{color:var(--gold);font-weight:900}
+ul.check{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+ul.check li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 16px 13px 44px;position:relative}
+ul.check li::before{content:"✓";position:absolute;left:16px;top:12px;color:var(--red);font-weight:900}
+.note{background:var(--chip);border-radius:14px;padding:14px 18px;margin-top:16px}
+footer{color:var(--mut);font-size:.85rem;margin-top:36px;border-top:1px solid var(--line);padding-top:14px}
+@media(max-width:560px){.stop img{height:190px}.hero img{height:46vh}}
+
+  /* ---------- Password gate (same as index) ---------- */
+  body.locked #app{display:none}
+  .gate{display:none}
+  body.locked .gate{display:flex;align-items:center;justify-content:center;min-height:100dvh;position:relative;padding:24px 18px calc(24px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));background:linear-gradient(160deg,#16264f,#22356b)}
+  .gate-card{position:relative;width:100%;max-width:400px;background:#fff;color:#16233f;border:1px solid #d3ddee;border-radius:22px;padding:34px 28px 26px;box-shadow:0 10px 30px rgba(0,0,0,.35);text-align:center;font-family:"Noto Sans TC",system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif}
+  @media (prefers-color-scheme: dark){.gate-card{background:#17233c;color:#eef2fa;border-color:#2c3d5f}}
+  .gate-kicker{font-size:.82rem;font-weight:700;letter-spacing:.22em;color:#c8922a;margin:0 0 6px}
+  .gate-title{font-family:"Noto Serif TC",serif;font-weight:900;font-size:1.9rem;line-height:1.2;margin:0}
+  .gate-sub{margin:10px 0 0;opacity:.75;font-size:.95rem}
+  .gate form{margin-top:24px;text-align:left}
+  .gate label{display:block;font-weight:700;font-size:.92rem;margin-bottom:8px}
+  .gate input{width:100%;min-height:52px;padding:12px 16px;border:1.5px solid #d3ddee;border-radius:14px;background:transparent;color:inherit;font:inherit;font-size:1.05rem;letter-spacing:.35em;text-align:center;box-sizing:border-box}
+  .gate input::placeholder{letter-spacing:normal;opacity:.6}
+  .gate input:focus{outline:3px solid #c8922a;outline-offset:1px}
+  .gate button{width:100%;min-height:52px;margin-top:14px;border:0;border-radius:14px;cursor:pointer;background:#c93e26;color:#fff;font:inherit;font-weight:900;font-size:1.02rem}
+  .gate button:hover{background:#b2341f}
+  .gate button:focus-visible{outline:3px solid #c8922a;outline-offset:2px}
+  .gate-error{min-height:1.6em;margin:12px 0 0;color:#d64a2f;font-weight:700;font-size:.92rem;text-align:center}
+  @keyframes gate-shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+  .gate-card.shake{animation:gate-shake .28s ease 2}
+  @media (prefers-reduced-motion: reduce){.gate-card.shake{animation:none}}
+</style>
+</head>
+<body class="locked">
+
+<div class="gate" id="gate">
+  <div class="gate-card" id="gate-card">
+    <p class="gate-kicker">2027 冬 · 東京自助</p>
+    <h1 class="gate-title">1/25 岩原滑雪日</h1>
+    <p class="gate-sub">岩原滑雪＋車站泡湯晚餐<br>請輸入密碼查看完整行程</p>
+    <form id="gate-form" novalidate>
+      <label for="gate-password">密碼</label>
+      <input id="gate-password" type="password" inputmode="numeric" autocomplete="current-password" placeholder="請輸入密碼" aria-describedby="gate-error" />
+      <button type="submit">進入行程</button>
+      <p class="gate-error" id="gate-error" role="alert" aria-live="polite"></p>
+    </form>
+  </div>
+</div>
+
+<div id="app"></div>
+
+<script>
+
+// Pure-JS SHA-256 / HMAC / PBKDF2 / ChaCha20 for the password gate.
+// (WebCrypto is not guaranteed inside sandboxed iframes, so no dependency on it.)
+var SHA256_K = [
+  0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,
+  0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,
+  0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,
+  0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,
+  0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,
+  0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,
+  0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,
+  0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2
+];
+var SHA256_H0 = [0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];
+
+function sha256Compress(H, block, off) {
+  var w = new Array(64), i, t1, t2;
+  for (i = 0; i < 16; i++) {
+    w[i] = (block[off + i*4] << 24) | (block[off + i*4 + 1] << 16) |
+           (block[off + i*4 + 2] << 8) | block[off + i*4 + 3];
+  }
+  for (i = 16; i < 64; i++) {
+    var s0 = ((w[i-15] >>> 7) | (w[i-15] << 25)) ^ ((w[i-15] >>> 18) | (w[i-15] << 14)) ^ (w[i-15] >>> 3);
+    var s1 = ((w[i-2] >>> 17) | (w[i-2] << 15)) ^ ((w[i-2] >>> 19) | (w[i-2] << 13)) ^ (w[i-2] >>> 10);
+    w[i] = (w[i-16] + s0 + w[i-7] + s1) | 0;
+  }
+  var a=H[0],b=H[1],c=H[2],d=H[3],e=H[4],f=H[5],g=H[6],h=H[7];
+  for (i = 0; i < 64; i++) {
+    var S1 = ((e >>> 6) | (e << 26)) ^ ((e >>> 11) | (e << 21)) ^ ((e >>> 25) | (e << 7));
+    var ch = (e & f) ^ (~e & g);
+    t1 = (h + S1 + ch + SHA256_K[i] + w[i]) | 0;
+    var S0 = ((a >>> 2) | (a << 30)) ^ ((a >>> 13) | (a << 19)) ^ ((a >>> 22) | (a << 10));
+    var maj = (a & b) ^ (a & c) ^ (b & c);
+    t2 = (S0 + maj) | 0;
+    h=g; g=f; f=e; e=(d+t1)|0; d=c; c=b; b=a; a=(t1+t2)|0;
+  }
+  return [(H[0]+a)|0,(H[1]+b)|0,(H[2]+c)|0,(H[3]+d)|0,
+          (H[4]+e)|0,(H[5]+f)|0,(H[6]+g)|0,(H[7]+h)|0];
+}
+
+// Hash `msg` continuing from state H, where prefixLen bytes (a multiple of 64)
+// were already compressed into H. Returns Uint8Array(32).
+function sha256Continue(H, msg, prefixLen) {
+  var total = prefixLen + msg.length;
+  var padded = msg.length + 9;
+  padded += (64 - (padded % 64)) % 64;
+  var buf = new Uint8Array(padded);
+  buf.set(msg);
+  buf[msg.length] = 0x80;
+  var bitHi = Math.floor(total / 0x20000000), bitLo = (total << 3) >>> 0;
+  var p = padded - 8;
+  buf[p]   = (bitHi >>> 24) & 255; buf[p+1] = (bitHi >>> 16) & 255;
+  buf[p+2] = (bitHi >>> 8) & 255;  buf[p+3] = bitHi & 255;
+  buf[p+4] = (bitLo >>> 24) & 255; buf[p+5] = (bitLo >>> 16) & 255;
+  buf[p+6] = (bitLo >>> 8) & 255;  buf[p+7] = bitLo & 255;
+  var state = H;
+  for (var off = 0; off < padded; off += 64) state = sha256Compress(state, buf, off);
+  var out = new Uint8Array(32);
+  for (var i = 0; i < 8; i++) {
+    out[i*4] = (state[i] >>> 24) & 255; out[i*4+1] = (state[i] >>> 16) & 255;
+    out[i*4+2] = (state[i] >>> 8) & 255; out[i*4+3] = state[i] & 255;
+  }
+  return out;
+}
+function sha256(msg) { return sha256Continue(SHA256_H0, msg, 0); }
+
+function hmacStates(key) {
+  var ipad = new Uint8Array(64), opad = new Uint8Array(64), i, k;
+  for (i = 0; i < 64; i++) {
+    k = i < key.length ? key[i] : 0;
+    ipad[i] = k ^ 0x36; opad[i] = k ^ 0x5c;
+  }
+  return { i: sha256Compress(SHA256_H0, ipad, 0), o: sha256Compress(SHA256_H0, opad, 0) };
+}
+function hmacSha256(states, msg) {
+  return sha256Continue(states.o, sha256Continue(states.i, msg, 64), 64);
+}
+
+// PBKDF2-HMAC-SHA256, 32-byte output.
+function pbkdf2(passwordBytes, salt, iterations) {
+  var states = hmacStates(passwordBytes);
+  var first = new Uint8Array(salt.length + 4);
+  first.set(salt); first[salt.length + 3] = 1;
+  var u = hmacSha256(states, first);
+  var t = new Uint8Array(u);
+  for (var i = 1; i < iterations; i++) {
+    u = hmacSha256(states, u);
+    for (var j = 0; j < 32; j++) t[j] ^= u[j];
+  }
+  return t;
+}
+
+// ChaCha20 (RFC 8439), counter starts at 0. XORs data in place copy.
+function chacha20(key, nonce, data) {
+  function rotl(v, n) { return (v << n) | (v >>> (32 - n)); }
+  function qr(s, a, b, c, d) {
+    s[a] = (s[a] + s[b]) | 0; s[d] = rotl(s[d] ^ s[a], 16);
+    s[c] = (s[c] + s[d]) | 0; s[b] = rotl(s[b] ^ s[c], 12);
+    s[a] = (s[a] + s[b]) | 0; s[d] = rotl(s[d] ^ s[a], 8);
+    s[c] = (s[c] + s[d]) | 0; s[b] = rotl(s[b] ^ s[c], 7);
+  }
+  function word(bytes, off) {
+    return bytes[off] | (bytes[off+1] << 8) | (bytes[off+2] << 16) | (bytes[off+3] << 24);
+  }
+  var out = new Uint8Array(data.length);
+  var counter = 0;
+  for (var pos = 0; pos < data.length; pos += 64) {
+    var s = [
+      0x61707865, 0x3320646e, 0x79622d32, 0x6b206574,
+      word(key,0), word(key,4), word(key,8), word(key,12),
+      word(key,16), word(key,20), word(key,24), word(key,28),
+      counter, word(nonce,0), word(nonce,4), word(nonce,8)
+    ];
+    var init = s.slice();
+    for (var r = 0; r < 10; r++) {
+      qr(s,0,4,8,12); qr(s,1,5,9,13); qr(s,2,6,10,14); qr(s,3,7,11,15);
+      qr(s,0,5,10,15); qr(s,1,6,11,12); qr(s,2,7,8,13); qr(s,3,4,9,14);
+    }
+    var block = new Uint8Array(64);
+    for (var i = 0; i < 16; i++) {
+      var v = (s[i] + init[i]) | 0;
+      block[i*4] = v & 255; block[i*4+1] = (v >>> 8) & 255;
+      block[i*4+2] = (v >>> 16) & 255; block[i*4+3] = (v >>> 24) & 255;
+    }
+    var n = Math.min(64, data.length - pos);
+    for (var j = 0; j < n; j++) out[pos + j] = data[pos + j] ^ block[j];
+    counter++;
+  }
+  return out;
+}
+
+  // ---- Encrypted itinerary content ----
+  // ChaCha20 with a key derived from the password via PBKDF2-HMAC-SHA256
+  // (60000 iterations), same salt as index.html so one unlock in a browser
+  // session opens every page. To edit: decrypt, edit, re-encrypt with a
+  // fresh nonce (and a fresh shared salt across all pages), replace constants.
+  var GATE_SALT = 'B7a5XaD5H5z0sFqpKppKMQ==';
+  var GATE_NONCE = 'NqPRDSGYMMKBsqVh';
+  var GATE_DATA =
+    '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';
+  var GATE_PREFIX = 'TOKYO-TRIP-OK\n';
+
+  function b64ToBytes(b64) {
+    var bin = atob(b64), out = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+    return out;
+  }
+  function bytesToB64(bytes) {
+    var bin = '';
+    for (var i = 0; i < bytes.length; i += 8192) {
+      bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 8192));
+    }
+    return btoa(bin);
+  }
+  function tryDecrypt(key) {
+    var plain = chacha20(key, b64ToBytes(GATE_NONCE), b64ToBytes(GATE_DATA));
+    var text = new TextDecoder().decode(plain);
+    if (text.indexOf(GATE_PREFIX) !== 0) return null;
+    return text.slice(GATE_PREFIX.length);
+  }
+  function showContent(html) {
+    var app = document.getElementById('app');
+    app.innerHTML = html;
+    // Scripts inserted via innerHTML do not run; re-create them so tabs/copy buttons work.
+    var scripts = app.querySelectorAll('script');
+    scripts.forEach(function (old) {
+      var s = document.createElement('script');
+      for (var i = 0; i < old.attributes.length; i++) {
+        s.setAttribute(old.attributes[i].name, old.attributes[i].value);
+      }
+      s.textContent = old.textContent;
+      old.parentNode.replaceChild(s, old);
+    });
+    document.body.classList.remove('locked');
+  }
+
+  (function () {
+    try {
+      var saved = sessionStorage.getItem('tokyo-trip-key');
+      if (saved) {
+        var restored = tryDecrypt(b64ToBytes(saved));
+        if (restored !== null) { showContent(restored); return; }
+        sessionStorage.removeItem('tokyo-trip-key');
+      }
+    } catch (e) {}
+
+    var form = document.getElementById('gate-form');
+    var input = document.getElementById('gate-password');
+    var error = document.getElementById('gate-error');
+    var card = document.getElementById('gate-card');
+    var button = form.querySelector('button');
+    input.focus();
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      button.disabled = true;
+      button.textContent = '解鎖中…';
+      error.textContent = '';
+      setTimeout(function () {
+        var key = pbkdf2(new TextEncoder().encode(input.value.trim()),
+                         b64ToBytes(GATE_SALT), 60000);
+        var html = tryDecrypt(key);
+        if (html !== null) {
+          try { sessionStorage.setItem('tokyo-trip-key', bytesToB64(key)); } catch (err) {}
+          showContent(html);
+          window.scrollTo(0, 0);
+        } else {
+          button.disabled = false;
+          button.textContent = '進入行程';
+          error.textContent = '密碼不正確，請再試一次。';
+          input.value = '';
+          input.focus();
+          card.classList.remove('shake');
+          void card.offsetWidth;
+          card.classList.add('shake');
+        }
+      }, 30);
+    });
+  })();
+</script>
+</body>
+</html>
