@@ -1637,6 +1637,24 @@ function chacha20(key, nonce, data) {
       if (buysCard && buysCard.parentNode) buysCard.parentNode.insertBefore(rcard, buysCard.nextSibling);
     }
 
+    // Coupons entry (added by 小豬 Muse, 2026-12-29): after restaurants.
+    if (!document.getElementById('coupons-entry')) {
+      var ccard = document.createElement('a');
+      ccard.id = 'coupons-entry';
+      ccard.href = 'coupons.html';
+      ccard.style.cssText = 'display:block;margin:12px 0 4px;padding:16px 20px;border-radius:16px;' +
+        'background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);' +
+        'text-decoration:none;color:var(--ink)';
+      ccard.innerHTML = '<span style="display:block;font-size:.78rem;font-weight:700;' +
+        'letter-spacing:.18em;color:var(--vermilion)">優惠券收集 · LIKEJAPAN 等</span>' +
+        '<span style="display:block;font-family:\'Noto Serif TC\',serif;font-weight:900;' +
+        'font-size:1.25rem;margin:2px 0">優惠券與免稅提醒 →</span>' +
+        '<span style="display:block;color:var(--muted);font-size:.94rem">' +
+        '每張券標門檻、折扣分級、能否併用免稅與哪天行程可用，含免稅先付後退提醒。</span>';
+      var restCard = document.getElementById('restaurants-entry');
+      if (restCard && restCard.parentNode) restCard.parentNode.insertBefore(ccard, restCard.nextSibling);
+    }
+
     var el = document.getElementById('countdown');
     if (el) {
       var depart = new Date(2027, 0, 19);
