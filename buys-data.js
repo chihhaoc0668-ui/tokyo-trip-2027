@@ -3,8 +3,47 @@
 // source（Facebook/Threads）、why、when（販售期間）、price、transport、fit、note、url（原貼文）、imgs（1~2 張真實照片，img/picks/ 下 SVG）。
 // 內容公開存放，只寫公開資訊，不寫家人私人資料。
 window.PICKS = {
-  updated: "2026-12-28",
+  updated: "2026-12-29",
   days: [
+    {
+          "date": "2026-12-29",
+          "items": [
+                {
+                      "cat": "好買",
+                      "tag": "日本限定",
+                      "title": "BLUE POND 焦糖脆餅 Caramel Crispy（成田機場T2快閃）",
+                      "area": "成田機場第2航廈（過安檢後，快閃至3月）；原僅札幌大丸／新千歲機場",
+                      "source": "Threads",
+                      "why": "北海道焦糖牛奶甜點專門店代表作，6個月賣破100萬個、大丸札幌限定排行第1、常下午售完；這次成田T2快閃到3月，東京行程回程有機會買到。台灣價未查證、不宣稱超值。",
+                      "when": "快閃至2027年3月（貼文說法）",
+                      "price": "4入¥1,080／6入¥1,620／10入¥2,700（稅込，查證）",
+                      "transport": "1/29回程成田機場內",
+                      "fit": "1/29 回程（前提：回程航班在第2航廈）",
+                      "note": "⚠️回程航班航廈未確認：若在T1/T3出發，過安檢後進不了T2櫃位，先核對訂位。賞味期限與免稅現場確認；體積小好帶。",
+                      "url": "https://www.threads.com/@yyvesl/post/DhW1mqsmPCb",
+                      "imgs": [
+                            "img/picks/20261229-bluepond-1.svg"
+                      ]
+                },
+                {
+                      "cat": "好買",
+                      "tag": "日本限定",
+                      "title": "Gransta東京 2026限定伴手禮銷量TOP5（東京車站）",
+                      "area": "東京車站 Gransta東京（丸之內地下檢票口內）",
+                      "source": "Facebook",
+                      "why": "2026/10實體營收排行：1 COCORIS榛果可可法式酥餅10入¥1,500（與12/25收集的COCORIS不同口味）、2 The Maple Mania楓糖餅乾綜合罐14片¥2,500（含Gransta限定起司口味）、3 じゃがボルダ龍宮海苔洋芋片4袋¥1,150、4 Ivorish MAISON費南雪5入¥1,296、5 ヒトツブカンロ蝴蝶結軟糖東京限定電車罐6入¥1,600。送禮自用都好分。台灣價未查證。",
+                      "when": "常態販售（排行統計2026/10）",
+                      "price": "¥1,150–2,500",
+                      "transport": "1/23東京車站日順路",
+                      "fit": "1/23 東京車站逛街日",
+                      "note": "貼文配圖為AI生成示意、排行與價格以現場為準；熱門品可能售完，看到先買。免稅與賞味期限現場確認。",
+                      "url": "https://www.facebook.com/lovenotes.info/posts/pfbid0Yv2NWZs2YSPZoffB6pABs4Bga4wtiaNG6Mf4EDmqvHn9CJL19gQSr9adKUmNVfHTl",
+                      "imgs": [
+                            "img/picks/20261229-gransta-top5-1.svg"
+                      ]
+                }
+          ]
+    },
     {
       "date": "2026-12-28",
       "items": [
