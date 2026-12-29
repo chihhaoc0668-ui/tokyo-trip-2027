@@ -13,7 +13,7 @@ window.COUPONS = {
       expiry: "以 LikeJapan 券頁為準，出發前核對",
       how: "結帳前出示券面條碼，須連網即時開啟，帶護照",
       note: "與 OS Drug 取捨：先列清單、先看 OS Drug 現金價再決定結帳處，避免兩邊都湊不滿門檻。總額低時 OS Drug 可能較划算。",
-      url: "https://app.likejapan.com/zh-tw"
+      url: "https://app.likejapan.com/zh-tw/coupon/ueno-takeya"
     },
     {
       name: "唐吉訶德",
@@ -25,8 +25,9 @@ window.COUPONS = {
       branches: "唐吉訶德適用分店，以券頁為準",
       expiry: "以 LikeJapan 券頁為準，出發前核對",
       how: "結帳時現場連網點進券頁出示最新條碼讓店員刷，截圖不收；帶護照",
-      note: "湊不到 ¥10,000 門檻就只有退稅，不要為湊門檻多買。",
-      url: "https://app.likejapan.com/zh-tw"
+      note: "湊不到 ¥10,000 門檻就只有退稅，不要為湊門檻多買。LikeJapan 列表點 Donki 進券面（直達為短連結，結帳時現場開啟）。",
+      url: "https://app.likejapan.com/zh-tw",
+      urlLabel: "券面在列表內（LikeJapan 列表，點 Donki）"
     },
     {
       name: "藥妝連鎖（杉藥局／Welcia 等）",
@@ -39,7 +40,10 @@ window.COUPONS = {
       expiry: "杉藥局至 2027-02-28；其餘以券頁為準",
       how: "結帳前出示券面條碼，須連網即時開啟，帶護照",
       note: "總額 ¥10,000 以下改用多慶屋券或 OS Drug，比較划算。",
-      url: "https://app.likejapan.com/zh-tw"
+      urls: [
+        {label: "杉藥局券頁（LikeJapan）", url: "https://app.likejapan.com/zh-tw/coupon/sugi-pharmacy"},
+        {label: "Welcia 券頁（LikeJapan）", url: "https://app.likejapan.com/zh-tw/coupon/welcia-drugstore-discount"}
+      ]
     },
     {
       name: "東京站一番街",
@@ -52,7 +56,7 @@ window.COUPONS = {
       expiry: "以 LikeJapan 券頁為準，名額用完即止",
       how: "結帳前出示券面，須連網即時開啟",
       note: "伴手禮集中在一番街結帳比較容易湊滿 ¥5,500。",
-      url: "https://app.likejapan.com/zh-tw"
+      url: "https://app.likejapan.com/zh-tw/coupon/tokyo-station-ichibangai-coupon"
     },
     {
       name: "大丸＋松坂屋",
@@ -65,7 +69,7 @@ window.COUPONS = {
       expiry: "以 LikeJapan 券頁為準，出發前核對",
       how: "結帳前出示券面條碼，須連網即時開啟，帶護照",
       note: "食品與部分品牌可能除外，結帳前先問櫃檯。",
-      url: "https://app.likejapan.com/zh-tw"
+      url: "https://app.likejapan.com/zh-tw/coupon/daimaru-departmentstore-5percent-off"
     },
     {
       name: "LABI 山田（ヤマダ電機）",
@@ -78,7 +82,7 @@ window.COUPONS = {
       expiry: "以 LikeJapan 券頁為準，出發前核對",
       how: "結帳前出示券面條碼，須連網即時開啟，帶護照",
       note: "ヨドバシ池袋與 mont-bell 無 LikeJapan 券，別白找。",
-      url: "https://app.likejapan.com/zh-tw"
+      url: "https://app.likejapan.com/zh-tw/coupon/labi-yamada-7percent-coupon"
     },
     {
       name: "EDION",
@@ -91,7 +95,7 @@ window.COUPONS = {
       expiry: "以 LikeJapan 券頁為準，出發前核對",
       how: "結帳前出示券面條碼，須連網即時開啟，帶護照",
       note: "先比含折扣價與其他通路，划算再買。",
-      url: "https://app.likejapan.com/zh-tw"
+      url: "https://app.likejapan.com/zh-tw/coupon/EDION-7percent-discount-coupon"
     },
     {
       name: "池袋東武百貨",
@@ -104,7 +108,7 @@ window.COUPONS = {
       expiry: "至 2027-09-30（查證日 2026-12-27）",
       how: "先到 2F 免稅櫃檯換優惠券，再結帳出示，帶護照",
       note: "1/22 只是藥妝先看，主力藥妝採買在 1/24 上野，不要為了券改行程。",
-      url: "https://app.likejapan.com/zh-tw"
+      url: "https://app.likejapan.com/zh-tw/coupon/tobu-department-store-5percent-discount"
     },
     {
       name: "Handmade Gardens（池袋）",
@@ -117,7 +121,7 @@ window.COUPONS = {
       expiry: "期限未查證，出發前核對券頁",
       how: "結帳／報名前出示券面，須連網即時開啟",
       note: "有興趣做手作再用，不必專程排。",
-      url: "https://app.likejapan.com/zh-tw"
+      url: "https://app.likejapan.com/zh-tw/coupon/handmade-gardens"
     },
     {
       name: "Alpen／SPORTS DEPO／Alpen Outdoors",
@@ -130,7 +134,7 @@ window.COUPONS = {
       expiry: "至 2027-12-31",
       how: "結帳出示券面掃條碼，本人護照；不可併用其他折扣",
       note: "雪衣主方案是 Workman；Alpen 是買雪地用品時的備選通路。",
-      url: ""
+      url: "https://app.likejapan.com/zh-tw/coupon/alpen-coupon"
     },
     {
       name: "西武・崇光百貨",
@@ -143,7 +147,8 @@ window.COUPONS = {
       expiry: "至 2027-12-31",
       how: "結帳前出示券面，帶護照；不可併用其他折扣",
       note: "與東武 5% 券同在池袋，買百貨品項時比哪張適用。",
-      url: ""
+      url: "https://www.sogo-seibu.jp/en/global",
+      urlLabel: "官方券頁（西武・崇光 Global，頁內 5%OFF QR）"
     },
     {
       name: "成田機場 Fa-So-La",
@@ -155,8 +160,9 @@ window.COUPONS = {
       branches: "成田機場 Fa-So-La 適用店",
       expiry: "至 2027-03-31",
       how: "結帳前出示券面",
-      note: "先辦海關退稅確認、託運後再逛，留意登機時間。",
-      url: ""
+      note: "先辦海關退稅確認、託運後再逛，留意登機時間。券面由合作通路發放、查不到官方券面直達；官方預約站預約同享 5% OFF，出發前 1 個月至 2 天前預約。",
+      url: "https://www.fasola-shop.com/en/",
+      urlLabel: "官方預約站（預約享 5% OFF）"
     },
     {
       name: "ANA DUTY FREE（成田）",
@@ -168,8 +174,9 @@ window.COUPONS = {
       branches: "成田機場 ANA DUTY FREE 適用店",
       expiry: "至 2027-01-31（涵蓋 1/29 回程）",
       how: "結帳前出示券面",
-      note: "期限只到 1/31，回程當天記得用，過期作廢。",
-      url: ""
+      note: "期限只到 1/31，回程當天記得用，過期作廢。券面由合作通路發放、查不到官方券面直達，連結為官方預約站。",
+      url: "https://www.anadf.com/",
+      urlLabel: "官方預約站（ANA DUTY FREE）"
     }
   ]
 };

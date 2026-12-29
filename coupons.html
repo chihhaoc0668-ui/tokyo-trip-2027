@@ -306,7 +306,8 @@ function chacha20(key, nonce, data) {
       });
       html += '</table>';
       if (it.note) html += '<p>' + esc(it.note) + '</p>';
-      if (it.url) html += '<div class="links"><a href="' + esc(it.url) + '" target="_blank" rel="noopener">券頁（LikeJapan）</a></div>';
+      var links = it.urls || (it.url ? [{label: it.urlLabel || '券頁（LikeJapan）', url: it.url}] : []);
+      if (links.length) html += '<div class="links">' + links.map(function(l){ return '<a href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc(l.label) + '</a>'; }).join(' ') + '</div>';
       html += '</article>';
     });
     if (!shown) html = '<div class="empty">這天目前沒有對應的券。</div>';
