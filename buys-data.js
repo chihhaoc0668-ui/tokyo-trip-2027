@@ -3,8 +3,32 @@
 // source（Facebook/Threads）、why、when（販售期間）、price、transport、fit、note、url（原貼文）、imgs（1~2 張真實照片，img/picks/ 下 SVG）。
 // 內容公開存放，只寫公開資訊，不寫家人私人資料。
 window.PICKS = {
-  updated: "2026-12-29",
+  updated: "2026-12-30",
   days: [
+    {
+      "date": "2026-12-30",
+      "items": [
+        {
+          "cat": "好買",
+          "tag": "日本限定",
+          "title": "neko chef サンドクッキー（卡門貝爾起司＆檸檬）",
+          "area": "東京車站八重洲北口 東京ギフトパレット內 neko chef 店（檢票口外）",
+          "source": "Facebook",
+          "why": "東京車站限定甜點品牌招牌：北海道牛乳檸檬餅乾夾卡門貝爾起司巧克力（起司中卡門貝爾73%），2026年東京ギフトパレット全館銷量第5名，貓咪主廚包裝適合送禮。台灣價未查證、不宣稱超值；貼文為代購批發文（PR性質）。",
+          "when": "常態販售，平日9:30–20:30／週末9:00–20:30",
+          "price": "8枚入¥1,300／16枚入¥2,601（稅込，查證）",
+          "transport": "1/23東京車站日順路，八重洲北口出站即達",
+          "fit": "1/23 東京車站逛街日",
+          "note": "常溫餅乾、體積小好帶；賞味期限與免稅現場確認（ギフトパレット多數店可免稅、以櫃檯為準）。",
+          "url": "https://www.facebook.com/groups/PRETTYLADYGROUP/permalink/4667539523488217/",
+          "imgs": [
+            "img/picks/20261230-neko-chef-1.svg",
+            "img/picks/20261230-neko-chef-2.svg"
+          ]
+        }
+      ]
+    },
+
     {
           "date": "2026-12-29",
           "items": [
