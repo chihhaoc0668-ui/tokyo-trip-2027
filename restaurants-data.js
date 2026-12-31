@@ -1,11 +1,15 @@
 // 餐廳收集資料：依 Tabelog 分數由高到低排序，無評分放最後。
 // 欄位：name、type、area、status（已排入/備案/收藏）、statusText、why、
 // tabelog（{score, count, url} 或 null）、note、imgs（img/restaurants/ 下 SVG）。
-// 內容公開存放，只寫公開資訊。分數查證日 2026-12-27，出發前再核對。
+// 內容公開存放，只寫公開資訊。分數查證日 2026-12-31（新6家）／2026-12-27（原29家），出發前再核對。
 window.RESTAURANTS = {
-  updated: "2026-12-27",
+  updated: "2026-12-31",
   items: [
+    {name:"六厘舎 東京駅東京ラーメンストリート",type:"沾麵",area:"東京車站",status:"收藏",statusText:"收藏，1/23 順路",why:"濃厚豚骨魚介沾麵 ¥950 起，百名店，排隊長；湯頭豚骨雞骨魚介非牛，凱嫻、珈可吃，點餐前再確認。",tabelog:{score:"3.77",count:"8,036",url:"https://tabelog.com/tokyo/A1302/A130201/13093047/"},imgs:["img/restaurants/rest30-1.svg","img/restaurants/rest30-2.svg"]},
+    {name:"喫茶YOU 銀座",type:"蛋包飯",area:"東銀座",status:"收藏",statusText:"收藏，未排入",why:"1970 年老喫茶店，半熟蛋包飯名物，歌舞伎座旁；11:00–16:30、週三休、只收現金，常排隊。",tabelog:{score:"3.72",count:"3,865",url:"https://tabelog.com/tokyo/A1301/A130101/13002318/"},imgs:["img/restaurants/rest31-1.svg","img/restaurants/rest31-2.svg"]},
     {name:"壽々喜園 淺草本店",type:"抹茶冰淇淋",area:"淺草",status:"已排入",statusText:"1/20 順路加站",why:"世界最濃抹茶冰淇淋，濃度分 7 段，No.7 最濃。",tabelog:{score:"3.69",count:"1,510",url:"https://tabelog.com/tokyo/A1311/A131102/13153620/"},imgs:["img/restaurants/rest01-1.svg","img/restaurants/rest01-2.svg"]},
+    {name:"五代目花山烏冬 銀座店",type:"寬烏龍麵",area:"東銀座",status:"收藏",statusText:"收藏，未排入",why:"5cm 寬鬼ひも川烏龍麵（非蕎麥，珈、芯可吃），百名店；歌舞伎御膳含赤城牛壽司，凱嫻、珈避開該套餐，鬼釜為豬肉。",tabelog:{score:"3.63",count:"1,488",url:"https://tabelog.com/tokyo/A1301/A130101/13200630/"},imgs:["img/restaurants/rest32-1.svg","img/restaurants/rest32-2.svg"]},
+    {name:"麺散 原宿",type:"烏龍麵",area:"原宿・明治神宮前",status:"收藏",statusText:"收藏，未排入",why:"奶油培根蛋黃烏龍麵（培根為豬肉、烏龍非蕎麥），現打現煮，常排隊 30–60 分鐘。",tabelog:{score:"3.57",count:"1,520",url:"https://tabelog.com/tokyo/A1306/A130601/13225567/"},imgs:["img/restaurants/rest33-1.svg","img/restaurants/rest33-2.svg"]},
     {name:"糀らって",type:"酒粕冰淇淋",area:"越後湯澤車站",status:"已排入",statusText:"1/26 提醒要吃",why:"ぽんしゅ館內酒粕霜淇淋，晚餐後順路吃。",tabelog:{score:"3.54",count:"352",url:"https://tabelog.com/niigata/A1504/A150404/15013057/"},imgs:["img/restaurants/rest02-1.svg","img/restaurants/rest02-2.svg"]},
     {name:"うなぎ和友 新小岩",type:"鰻魚飯",area:"新小岩",status:"收藏",statusText:"收藏，未排入",why:"鰻魚滿到溢出漆盒的超大份量名店。",tabelog:{score:"3.54",count:"612",url:"https://tabelog.com/tokyo/A1312/A131204/13044020/"},imgs:["img/restaurants/rest03-1.svg","img/restaurants/rest03-2.svg"]},
     {name:"江戸肉割烹さゝや 淺草",type:"壽喜燒",area:"淺草",status:"已排入",statusText:"1/20 午餐",why:"棉花糖壽喜燒，特選牛鍋套餐專人代煮；凱嫻、珈不吃牛點雞肉／豬肉鍋。",tabelog:{score:"3.53",count:"320",url:"https://tabelog.com/tokyo/A1311/A131102/13316569/"},imgs:["img/restaurants/rest06-1.svg","img/restaurants/rest06-2.svg"]},
@@ -26,6 +30,8 @@ window.RESTAURANTS = {
     {name:"淺草苺座",type:"草莓甜點",area:"淺草",status:"已排入",statusText:"1/20 順路加站",why:"整顆草莓大福與草莓甜點。",tabelog:{score:"3.33",count:"157",url:"https://tabelog.com/tokyo/A1311/A131102/13234176/"},imgs:["img/restaurants/rest19-1.svg","img/restaurants/rest19-2.svg"]},
     {name:"雷一茶 淺草",type:"抹茶",area:"淺草",status:"已排入",statusText:"1/20 正選",why:"傳法院通抹茶，1/20 抹茶正選。",tabelog:{score:"3.29",count:"103",url:"https://tabelog.com/tokyo/A1311/A131102/13253097/"},imgs:["img/restaurants/rest20-1.svg","img/restaurants/rest20-2.svg"]},
     {name:"いづも 淺草橫町",type:"鰻玉丼",area:"淺草橫町",status:"備案",statusText:"1/20 備案",why:"鰻魚厚蛋丼 ¥3,190。",tabelog:{score:"3.28",count:"95",url:"https://tabelog.com/tokyo/A1311/A131102/13273904/"},imgs:["img/restaurants/rest21-1.svg","img/restaurants/rest21-2.svg"]},
+    {name:"AFURI 新宿ルミネ",type:"拉麵",area:"新宿",status:"收藏",statusText:"收藏，未排入",why:"柚子鹽拉麵 ¥1,490，雞湯清湯底非牛，凱嫻、珈可吃；新宿站 Lumine1 B2F，10:00–22:00。",tabelog:{score:"3.21",count:"588",url:"https://tabelog.com/tokyo/A1304/A130401/13202091/"},imgs:["img/restaurants/rest34-1.svg","img/restaurants/rest34-2.svg"]},
+    {name:"名代宇奈とと 上野店",type:"鰻魚飯",area:"上野",status:"收藏",statusText:"收藏，離飯店近",why:"炭烤平價鰻丼，上野站 JR 高架下、離飯店近，10:00–23:00，臨時想吃鰻魚的近便選擇。",tabelog:{score:"3.20",count:"350",url:"https://tabelog.com/tokyo/A1311/A131101/13112675/"},imgs:["img/restaurants/rest35-1.svg","img/restaurants/rest35-2.svg"]},
     {name:"とんこつもんじゃ コナマミレ",type:"文字燒",area:"淺草橫町",status:"備案",statusText:"1/20 備案",why:"豚骨湯底文字燒。",tabelog:{score:"3.17",count:"62",url:"https://tabelog.com/tokyo/A1311/A131102/13293725/"},imgs:["img/restaurants/rest22-1.svg","img/restaurants/rest22-2.svg"]},
     {name:"日本橋躻 六本木",type:"鰻魚飯",area:"六本木",status:"收藏",statusText:"收藏，未排入",why:"鰻魚堆滿重盒的マウンテン鰻重。",tabelog:{score:"3.16",count:"144",url:"https://tabelog.com/tokyo/A1307/A130701/13324096/"},imgs:["img/restaurants/rest23-1.svg","img/restaurants/rest23-2.svg"]},
     {name:"FLIPPER'S 吉祥寺",type:"舒芙蕾鬆餅",area:"吉祥寺",status:"收藏",statusText:"收藏，未排入",why:"奇跡的舒芙蕾鬆餅。",tabelog:{score:"3.15",count:"334",url:"https://tabelog.com/tokyo/A1320/A132001/13200801/"},imgs:["img/restaurants/rest24-1.svg","img/restaurants/rest24-2.svg"]},
