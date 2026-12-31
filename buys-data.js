@@ -3,8 +3,64 @@
 // source（Facebook/Threads）、why、when（販售期間）、price、transport、fit、note、url（原貼文）、imgs（1~2 張真實照片，img/picks/ 下 SVG）。
 // 內容公開存放，只寫公開資訊，不寫家人私人資料。
 window.PICKS = {
-  updated: "2026-12-30",
+  updated: "2026-12-31",
   days: [
+    {
+          "date": "2026-12-31",
+          "items": [
+                {
+                      "cat": "好買",
+                      "tag": "日本限定",
+                      "title": "7-ELEVEN 贅沢いちご ミルクスムージー＋まるで甘熟いちご",
+                      "area": "日本7-ELEVEN（冰沙限有專用機台分店）",
+                      "source": "Threads",
+                      "why": "1/15草莓日企劃第1彈：冰沙草莓果肉比現行款增量20%、用あまおう果泥；同日冬季限定三層草莓冰棒。台灣價未查證、不宣稱超值，屬日本超商限定嚐鮮。",
+                      "when": "2026/12/29起順次販售，期間限定、售完為止",
+                      "price": "冰沙¥420.12（含稅）／冰棒¥205.20（含稅）",
+                      "transport": "住宿周邊7-ELEVEN步行可達",
+                      "fit": "任一天回飯店前宵夜；1/20熟悉環境日先找有冰沙機台的分店",
+                      "note": "冰沙非每店都有；2027年1月下旬可能已下架，看到先買。冷凍品不能帶回台、現場吃完。",
+                      "url": "https://www.threads.com/@trave11un.jp/post/DhhY8ulnzMK",
+                      "imgs": [
+                            "img/picks/20261231-seven-strawberry-1.svg"
+                      ]
+                },
+                {
+                      "cat": "好買",
+                      "tag": "日本限定",
+                      "title": "LAWSON 生チョコ大福 6個入",
+                      "area": "日本LAWSON全國（部分店無）",
+                      "source": "Threads",
+                      "why": "一口大小生巧克力大福，6個分食剛好，貼文說新發售很好吃；與必吃LAWSON焙茶霜淇淋同店順路找。台灣價未查證、不宣稱超值。",
+                      "when": "2026/12/22起販售，結束日未公布",
+                      "price": "¥288（含稅，官方標準價），240kcal／包",
+                      "transport": "住宿周邊LAWSON步行可達",
+                      "fit": "任一天宵夜；找焙茶霜淇淋時一起看",
+                      "note": "季節商品，1月下旬可能下架；常溫／冷藏依包裝，帶回台注意賞味期限。",
+                      "url": "https://www.threads.com/@mia6131919/post/DhmSRFzmY4_",
+                      "imgs": [
+                            "img/picks/20261231-lawson-daifuku-1.svg"
+                      ]
+                },
+                {
+                      "cat": "好買",
+                      "tag": "日本限定",
+                      "title": "資生堂パーラー 東京ティー＆フルーツ（取扱店舗限定）",
+                      "area": "資生堂パーラー八重洲ショップ（東京站一番街）、エキュート渋谷、部分NewDays",
+                      "source": "Threads",
+                      "why": "2026/12/17新系列，紅茶×果實燒菓子、白貓包裝，取扱店舗限定，適合送禮；賞味期限約110–120天（製造日起）好帶。台灣買不到（限定通路），不宣稱超值。",
+                      "when": "2026/12/17起販售",
+                      "price": "ティーボール4個¥648／8個¥1,296；ティーサンド5枚¥783／9枚¥1,404；綜合BOX¥1,890",
+                      "transport": "1/23東京車站日順路八重洲店",
+                      "fit": "1/23東京車站逛街日",
+                      "note": "免稅與否現場確認；體積小、常溫可帶回台。",
+                      "url": "https://www.threads.com/@temiyage_calendar/post/DhmNhzpE_51",
+                      "imgs": [
+                            "img/picks/20261231-shiseido-tea-fruits-1.svg"
+                      ]
+                }
+          ]
+    },
     {
       "date": "2026-12-30",
       "items": [

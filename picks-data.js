@@ -3,8 +3,87 @@
 // transport、fit、note、url（原貼文）、imgs（1~2 張真實照片，img/picks/ 下 SVG）、tabelog（{score, count, url}，餐廳才填）。
 // 內容公開存放，只寫公開資訊，不寫家人私人資料。
 window.PICKS = {
-  updated: "2026-12-30",
+  updated: "2026-12-31",
   days: [
+    {
+          "date": "2026-12-31",
+          "items": [
+                {
+                      "cat": "活動",
+                      "title": "円山応挙 リアルの先へ 空間革命（江戸東京博物館，至1/24）",
+                      "area": "両国 江戸東京博物館1F特別展示室（JR両国站西口步行3分）",
+                      "source": "Facebook",
+                      "why": "博物館整修紀念特展，120件以上作品、大乗寺障壁画再現；高校生以下免費，65歲以上¥1,600，5人合計約¥5,800（一般2×¥2,100＋長輩¥1,600＋學生2免費），室內雨備、長輩可慢慢看。",
+                      "when": "2026/11/28–2027/1/24 9:30–17:30（週六至19:30），週一休館",
+                      "price": "一般¥2,100／65歲以上¥1,600／高校生以下免費；常設展另計",
+                      "transport": "住宿上野御徒町搭大江戶線至両国約15分鐘",
+                      "fit": "1/24上野日下午（最終日，週日人多）或1/20採買日順路；1/25後已結束",
+                      "note": "最終日1/24恰為週日，建議上午先去或改1/20；不需預約、可現場買票，擁擠時可能等候。",
+                      "url": "https://www.facebook.com/tokyoartmuseum/posts/pfbid0AV1DABhtsqL8CoBNwrvUiU5AxtydBBQSRsHA7ohy5zwiVbph7Xegn7LG59j3752fl",
+                      "imgs": [
+                            "img/picks/20261231-okyo-exhibition-1.svg"
+                      ]
+                },
+                {
+                      "cat": "好吃",
+                      "title": "肉の大山 上野店（精肉批發直營，名物メンチカツ）",
+                      "area": "上野6-13-2（JR上野站廣小路口步行2分、御徒町站北口步行5分）",
+                      "source": "Facebook",
+                      "why": "1932年創業精肉直營，店頭站飲＋店內73席可訂位；名物炸肉餅、可樂餅、火腿排便宜熱乎，非牛選擇有豬排、炸雞、火腿排（メンチ含牛肉成分未查證，不吃牛者先問店員或避開）。貼文12/31午餐點拼盤與牛排定食、店內幾乎都是日本人。",
+                      "when": "週二–六11:00–23:00、週日祝11:00–22:00、週一休",
+                      "price": "午餐預算¥1,000–1,999／人（Tabelog），店頭小吃百圓級",
+                      "transport": "住宿步行約7分鐘",
+                      "fit": "1/20採買日或1/24上野日午餐；任一晚回飯店前小吃",
+                      "note": "油煙味較重（貼文）；店頭外帶只收現金、店內可刷卡。Tabelog 3.49（2,511則，2026-12-31查）。",
+                      "url": "https://www.facebook.com/happycloud0108/posts/pfbid0FtDjM9CpxVC5MRY24VaX4juAiqyekjneD9bjKb8JX8eXShMKJhWACNb8AHNjDRt1l",
+                      "imgs": [
+                            "img/picks/20261231-niku-ohyama-1.svg"
+                      ],
+                      "tabelog": {
+                            "score": 3.49,
+                            "count": 2511,
+                            "url": "https://tabelog.com/tokyo/A1311/A131101/13016728/"
+                      }
+                },
+                {
+                      "cat": "好吃",
+                      "title": "鰻 駒形 前川 浅草本店（220年鰻魚老店，隅田川景）",
+                      "area": "台東区駒形2-1-29（淺草站步行約5分，隅田川畔）",
+                      "source": "Facebook",
+                      "why": "江戶時代創業約220年，秘傳醬汁代代添補，品牌鰻坂東太郎；全員非牛可吃，窗邊看隅田川與晴空塔，適合長輩慢慢吃的一餐。貼文兩人午餐¥14,100。",
+                      "when": "每日11:30–21:00（L.O.20:30）",
+                      "price": "うな重¥6,300／坂東太郎うな重¥7,800；16:00後加10%服務費，午餐較划算",
+                      "transport": "住宿搭銀座線至淺草約10分鐘再步行",
+                      "fit": "淺草日（日期待定）午餐正選或備案；與原淺草壽喜燒二選一",
+                      "note": "價格高、5人午餐約¥31,500起，屬紀念餐等級；建議訂位並確認窗邊席。Tabelog約3.5（約375則，2026-12-31查）。",
+                      "url": "https://www.facebook.com/happycloud0108/posts/pfbid02EGBryiZQgUFGnY5spAu6GbWPw66dTfrP9gHygUqs6mRhiQvarPjMk5x1aoJGNiVUl",
+                      "imgs": [
+                            "img/picks/20261231-komagata-maekawa-1.svg"
+                      ],
+                      "tabelog": {
+                            "score": 3.5,
+                            "count": 375,
+                            "url": "https://tabelog.com/en/tokyo/A1311/A131102/13003666/dtlrvwlst/"
+                      }
+                },
+                {
+                      "cat": "活動",
+                      "title": "太陽藥妝 SUNDRUG 上野阿美橫町中央口店折扣券（未稅滿額最高7%）",
+                      "area": "上野阿美橫町中央口店（住宿步行約8分鐘）",
+                      "source": "Threads",
+                      "why": "已知LikeJapan券清單外的新券：未稅滿¥10,000折3%、¥30,000折5%、¥50,000折7%，先折扣再退稅（貼文說法）；保健、常備藥、美妝一站買齊。與杉藥局最高8%、松本清MAX7%同級，適合比價後湊滿額。",
+                      "when": "有效期限未查證（貼文未註明），出發前再核對",
+                      "price": "門檻為未稅金額；是否限外國旅客、適用分店範圍未查證",
+                      "transport": "住宿步行約8分鐘",
+                      "fit": "1/24上野阿美橫町主力採買可用；1/20熟悉環境日先比價。這天可用：SUNDRUG券與多慶屋MAX7%二選一比總價",
+                      "note": "貼文為推廣性質，券面圖在原貼文第3張，結帳前出示手機畫面；條款以店家為準，勿只存截圖先確認可用方式。照片為上野另一分店店面。",
+                      "url": "https://www.threads.com/@hindu166877/post/DhfjAIUGH5L",
+                      "imgs": [
+                            "img/picks/20261231-sundrug-coupon-1.svg"
+                      ]
+                }
+          ]
+    },
     {
       "date": "2026-12-30",
       "items": [
