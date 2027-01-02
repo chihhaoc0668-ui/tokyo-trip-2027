@@ -17,7 +17,7 @@ window.PICKS = {
                 "when": "2027/1/13–1/26；每日5場90分鐘（11:00／12:50／14:40／16:30／18:20），另有外帶窗口",
                 "price": "周邊¥440起（見上）；餐飲價格未查證",
                 "transport": "住宿上野御徒町搭山手線至池袋約25分鐘",
-                "fit": "1/22池袋日順路（建議選14:40或16:30場，避開午餐與無敵家晚餐）",
+                "fit": "1/20池袋日順路（建議選14:40或16:30場，避開午餐與無敵家晚餐）",
                 "note": "官方入場／預約方式目前標示Coming Soon（2027-01-02查），出發前須再確認是否抽選預約、是否需要日本電話；全店無現金、只收電子支付；周邊僅限內用／外帶客人購買。",
                 "url": "https://www.facebook.com/groups/267827515572324/permalink/1237818548573211/",
                 "imgs": [
@@ -65,7 +65,7 @@ window.PICKS = {
                 "when": "2027/1/1–1/31（新年特別套裝只到1/6，這趟買不到）",
                 "price": "限定口味單球¥460（含稅）",
                 "transport": "任一順路分店，住宿周邊步行可達範圍先找",
-                "fit": "1/22池袋日或1/24上野日下午休息點",
+                "fit": "1/20池袋日或1/24上野日下午休息點",
                 "note": "售完即結束；冬季吃冰注意保暖，長輩可選小杯分食。",
                 "url": "https://www.threads.com/@shiga2.jp_f/post/Dhj1GhcmEyB",
                 "imgs": [
@@ -102,7 +102,7 @@ window.PICKS = {
                                   "when": "2027/1/2–1/26，第1部11:00–14:15／第2部15:00–18:10；休演1/11、1/18，1/22貸切無一般票",
                                   "price": "1等席¥10,000／2等席¥6,500／3等席¥3,500；學割1等¥7,000、2等¥4,500（需學生證）；耳機導覽各部¥800",
                                   "transport": "住宿搭銀座線至浅草約10分鐘再步行5分",
-                                  "fit": "淺草日（日期待定）下午第2部，或1/24上野日15:00第2部二選一；1/22池袋日貸切不可排",
+                                  "fit": "淺草日 1/22 貸切無一般票不可排；改 1/24 上野日下午第2部（15:00–18:10，取票須上午先辦）",
                                   "note": "票已開賣，熱門日先上チケットWeb松竹查餘票；當日券10:00起窗口先到先得、每人每部限1張，5人要一起排。訪日外國客窗口當日券另有折扣（細節未查證）。",
                                   "url": "https://facebook.com/61598195286797/posts/pfbid0gaHxwCKiM9iEyqooDwPrqdQ2G63h3LFa8QcgCqAN7Q94jVDGFqMWcyC1MkvSrX1yl/",
                                   "imgs": [
@@ -134,7 +134,7 @@ window.PICKS = {
                                   "when": "Richart 7大刷權益至2027/12/31；uniopen新權益至2027/6/30",
                                   "price": "—",
                                   "transport": "—",
-                                  "fit": "每天可用：LAWSON買必吃焙茶霜淇淋、1/22池袋ヨドバシ以外的BicCamera採買時切Pay著刷＋台新Pay+；其餘消費維持玩旅刷",
+                                  "fit": "每天可用：LAWSON買必吃焙茶霜淇淋、1/20池袋ヨドバシ以外的BicCamera採買時切Pay著刷＋台新Pay+；其餘消費維持玩旅刷",
                                   "note": "切換方案生效時點與台新Pay+在日本的實際可用店鋪，出發前查台新官網確認；切換來回是否影響玩旅刷回饋認列未查證。留言另提醒永豐JCB宣傳10%實際約8.5%且需季末搶登錄。",
                                   "url": "https://facebook.com/100044456585391/posts/pfbid0gpAP7hXzQjtwSJQJeNCow8bfoR7fisWrxj4RXwGPTDw2YeWxcaBVkcGP4ExHsfDbl/",
                                   "imgs": [
@@ -401,7 +401,7 @@ window.PICKS = {
           "when": "10:00–18:00，週二休（查證）",
           "price": "金銀霜淇淋¥1,000、金箔糰子¥700、熱紅豆湯／可可¥600",
           "transport": "上野搭銀座線到淺草約5分鐘，步行約5分鐘",
-          "fit": "1/20 淺草日參拜後順路小吃（週三有開）",
+          "fit": "1/22 淺草日參拜後順路小吃（週五有開）",
           "note": "金箔本身無味、吃的是視覺與奶香；冬天怕冷可改熱紅豆湯。店內另有金招財貓等緣起物伴手禮。",
           "url": "https://www.facebook.com/li.xing.hong.2025/posts/pfbid0LmBTaqtHKs7ehxLx2CPVLMc2PQk9BN6fuRiSVZvkosY8cVzKH747Mu6cN5BkjBxLl",
           "imgs": [
@@ -416,8 +416,8 @@ window.PICKS = {
           "why": "補LikeJapan清單外的新券：①Alpen／SPORTS DEPO／Alpen Outdoors滿¥5,500享5%OFF＋退稅，至2027-12-31，結帳出示券面掃條碼、需本人護照、不可與其他折扣併用，買雪地／運動用品可用。②西武・崇光百貨9.5折＋退稅，滿¥1,000（未稅）可用、至2027-12-31，適用西武池袋本店等指定店，食品與部分品牌除外。③成田Fa-So-La免稅店5%OFF至2027-03-31、ANA DUTY FREE成田5%OFF至2027-01-31，結帳前出示、不可併用、部分商品除外。",
           "when": "Alpen與西武至2027-12-31；Fa-So-La至2027-03-31；ANA成田至2027-01-31（券面查證，涵蓋行程）",
           "price": "Alpen滿¥5,500折5%＋退稅；西武滿¥1,000未稅9.5折＋退稅；機場免稅店5%OFF",
-          "transport": "西武池袋在1/22池袋行程順路；Alpen TOKYO在新宿；機場券1/29回程用",
-          "fit": "哪天可用：1/22 池袋用西武券（逛西武池袋時）；雪地裝備若在新宿Alpen買用Alpen券（1/24晚上新宿夜景同趟或雪地日前）；1/29 成田機場用Fa-So-La／ANA券",
+          "transport": "西武池袋在1/20池袋行程順路備選（西口）；Alpen TOKYO在新宿；機場券1/29回程用",
+          "fit": "哪天可用：1/20 池袋順路備選用西武券（逛西武池袋時）；雪地裝備若在新宿Alpen買用Alpen券（1/24晚上新宿夜景同趟或雪地日前）；1/29 成田機場用Fa-So-La／ANA券",
           "note": "券圖在原貼文裡，建議先存手機；結帳前主動出示券＋護照，唐吉訶德券仍不可用截圖（即時條碼）。折扣與門檻以券面及店家公告為準，退稅依2026/11新制先付後退。",
           "url": "https://www.facebook.com/groups/1661114367749249/permalink/2539965299864147/",
           "imgs": [
@@ -456,7 +456,7 @@ window.PICKS = {
           "when": "2027/1/1–6/30（官方貼文查證，涵蓋行程）",
           "price": "回饋上限：行動支付加碼NT$600/月、指定通路加碼NT$600/活動、新戶加碼NT$600/活動；3.5%基本回饋無上限（查證整理）",
           "transport": "不適用（出發前在台灣申辦）",
-          "fit": "哪天可用：1/21 迪士尼海洋、1/28 哈利波特影城在指定通路加碼名單內；每日超商（7-ELEVEN／LAWSON／FamilyMart）也適用；1/22 池袋 BIC CAMERA 可用指定通路加碼",
+          "fit": "哪天可用：1/21 迪士尼海洋、1/28 哈利波特影城在指定通路加碼名單內；每日超商（7-ELEVEN／LAWSON／FamilyMart）也適用；1/20 池袋 BIC CAMERA 可用指定通路加碼",
           "note": "需綁聯邦銀行帳戶自動扣繳並完成登錄才有3.5%；行動支付加碼單筆需換算NT$100以上、只限Apple Pay／Google Pay；結帳選日幣（JPY）勿選台幣DCC。申辦前先確認是否已有聯邦卡（新戶加碼資格）與核卡時間，細節以聯邦官網公告為準。",
           "url": "https://www.facebook.com/unionbankoftaiwan/posts/pfbid0KdSBPtyZ6Et8CiHyVEyZuzHmDu8iJwLLGevX3WWcJwDtgh3DkTF3HRfdz4y3MaJFl",
           "imgs": [
@@ -562,7 +562,7 @@ window.PICKS = {
                             "when": "平日11:15–14:30／16:00–20:00，週六日11:15–20:00，週二休（Tabelog查證）",
                             "price": "餃子¥540起，人均約¥1,000–1,999（Tabelog）",
                             "transport": "上野搭銀座線到淺草約5分鐘，步行約5分鐘",
-                            "fit": "1/20 淺草日當小吃或輕食備案（午餐已排壽喜燒，可下午分食一盤）",
+                            "fit": "1/22 淺草日當小吃或輕食備案（午餐已排壽喜燒，可下午分食一盤）",
                             "note": "31席、不接受訂位，熱門時段排隊；5人可能要分桌。非牛選擇多。",
                             "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02seLLd77aQUvE9GgtcoXtp63FiJMHKJwZanycpFVVj8seCnZYqet5sx7M6hX6YaGEl&id=61586487786648",
                             "imgs": [
@@ -623,7 +623,7 @@ window.PICKS = {
                             "when": "週三至週日營業、週一週二休；時間說法不一（8:30–17:00／11:00–17:30），去前查官方IG",
                             "price": "草莓蛋糕價格未查證",
                             "transport": "上野搭都營淺草線／銀座線轉乘到押上約15分鐘",
-                            "fit": "1/20 淺草日延伸到晴空塔一帶時順路（週三有開）",
+                            "fit": "1/22 淺草日延伸到晴空塔一帶時順路（週五有開）",
                             "note": "季節水果品項會換，1月草莓季機會高但不保證有同款；Tabelog評分未查證。原貼文為日文。",
                             "url": "https://www.threads.com/@hisashii_k20/post/DhaTZi2oyhb",
                             "imgs": [
@@ -644,7 +644,7 @@ window.PICKS = {
                             "when": "2027/1/22–1/24；一般開放日 1/23–1/24 10:00–18:00（1/22 為商務日、需事前登錄，查證）",
                             "price": "免費入場、開放日免事前登錄（查證）",
                             "transport": "上野搭 JR 山手線／京濱東北線到有樂町約10分鐘，步行約1–5分鐘",
-                            "fit": "1/24 上野行程後下午，或 1/23 池袋回程順路；1/22 商務日不建議",
+                            "fit": "1/24 上野行程後下午，或 1/20 池袋回程順路；1/22 商務日不建議",
                             "note": "週末人潮可能多，長輩可找座位休息、不要久站看決賽；各企劃時間出發前查官方節目表。",
                             "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0uz76j9fJrYxuqku1SBsbsiRJvTWBuWMGU611kaZBF5HCwYmiXsA6rhKPLG2gvhRl&id=61590450089120",
                             "imgs": [
@@ -711,7 +711,7 @@ window.PICKS = {
                             "when": "營業時間說法不一（有11:00–16:00、週三四休的資料），未查證，去前看店家 Instagram",
                             "price": "約 ¥1,000–2,000（第三方資料，未查證）",
                             "transport": "住宿一帶步行約15分鐘，或地鐵到新御徒町／藏前再步行",
-                            "fit": "1/24 上野日順路，或 1/22 白天；1/20 淺草日若週三休息就不要排",
+                            "fit": "1/24 上野日順路，或 1/22 白天；1/22 淺草日週五營業再確認",
                             "note": "小店、老屋樓梯留意長輩；不要全家5人硬擠，分組或外帶較穩。",
                             "url": "https://www.facebook.com/AlmaAlma/posts/pfbid076K9FJJzAYGRXjsJYfULzjmtrEFXiZ24yZTLBuPEyt4nE1EfJNgFhfQd5kh6izq2l",
                             "imgs": [
@@ -727,7 +727,7 @@ window.PICKS = {
                             "when": "12:00–19:00（官方商店頁查證；定休說法不一，去前核對）",
                             "price": "單品價格未查證",
                             "transport": "上野出發約15分鐘（地鐵或步行到藏前）",
-                            "fit": "1/20 淺草日下午順路藏前，或 1/24 上野日",
+                            "fit": "1/22 淺草日下午順路藏前，或 1/24 上野日",
                             "note": "熱門時段可能排隊、熱門品下午售完；有資料說只收現金，備好現金。原貼文同篇另介紹藏前選物店，可一起逛。",
                             "url": "https://www.facebook.com/AlmaAlma/posts/pfbid076K9FJJzAYGRXjsJYfULzjmtrEFXiZ24yZTLBuPEyt4nE1EfJNgFhfQd5kh6izq2l",
                             "imgs": [
@@ -788,7 +788,7 @@ window.PICKS = {
                             "when": "11:00–20:00，無定休（查證，去前核對）",
                             "price": "天丼 ¥2,300 起、海老天丼（4尾）¥2,700（2026/11 查證）",
                             "transport": "上野搭銀座線到淺草約10分鐘，步行約3分鐘",
-                            "fit": "1/20 淺草日午餐備案（正餐已排壽喜燒，當備案或改天）；傳法院通順路",
+                            "fit": "1/22 淺草日午餐備案（正餐已排壽喜燒，當備案或改天）；傳法院通順路",
                             "note": "只收現金（查證）；午間常排隊，別館（淺草1-31-9）座位多、有電梯，帶長輩優先看別館。原貼文為老店清單彙整。",
                             "url": "https://www.threads.com/@roolez553/post/DhPuXNumCbw",
                             "imgs": [
@@ -866,7 +866,7 @@ window.PICKS = {
                 "when": "展覽 2026/12/1–2027/3/2；特別點燈 2027/1/23 17:45–24:00（北齋與三麗鷗圖案每 15 分鐘交替）",
                 "price": "展覽本身不另收費，需展望台門票（票價未查證，出發前查官方）",
                 "transport": "上野搭銀座線到淺草轉東武／淺草線到押上，約 20–25 分鐘",
-                "fit": "1/23 池袋日晚上順路看點燈（不用上塔也能在塔下／隅田川邊看）；或 1/20 淺草日順路過橋上塔看展",
+                "fit": "1/23 東京車站日晚上順路看點燈（不用上塔也能在塔下／隅田川邊看）；或 1/22 淺草日順路過橋上塔看展",
                 "note": "點燈只有指定日，1/19–29 期間僅 1/23；限定周邊需有對應門票才能買、每日限購。長輩步行量：只看點燈不登塔最輕鬆。",
                 "url": "https://www.threads.com/@sky_niko516/post/Dg9QsxemnGV",
                 "imgs": [
@@ -883,7 +883,7 @@ window.PICKS = {
                 "when": "8:00–16:00（早餐 8:00–10:00，10:00 後一般菜單；來源略有出入，去前核對）",
                 "price": "早餐套餐 ¥850 起；一般套餐約 ¥1,780–1,980（查證）",
                 "transport": "上野搭銀座線到淺草約 10 分鐘，步行約 5 分鐘",
-                "fit": "1/20 淺草日早餐／輕午餐候選，雷門旁順路",
+                "fit": "1/22 淺草日早餐／輕午餐候選，雷門旁順路",
                 "note": "約 22 席、不能訂位，熱門時段排隊，5 人建議 8:00 開門到或外帶飯糰；有一款牛筋味噌湯，不吃牛者避開該款。",
                 "url": "https://www.facebook.com/maggie.kuo.18/posts/pfbid02BLoKLGD4DxCnvbJsNjEnd23YU2kBKnBVSXp19hFir9WCEgs7u8hawSNAecpRdWGwl",
                 "imgs": [
@@ -975,7 +975,7 @@ window.PICKS = {
                 "when": "12:00–18:30，週二公休（1/20 週三有營業）",
                 "price": "熱鬆餅單品 ¥750、套餐（附咖啡或紅茶）¥1,400、熱狗約 ¥480–580；只收現金、每人需點一杯飲料",
                 "transport": "上野搭銀座線到淺草約 10 分鐘，步行約 5–8 分鐘",
-                "fit": "1/20 淺草日下午茶候選，與傳法院通、六區一帶順路",
+                "fit": "1/22 淺草日下午茶候選，與傳法院通、六區一帶順路",
                 "note": "只有約 15 席、不能訂位，5 人可能要等或拆桌；現點現烤出餐慢，別排在趕時間前。",
                 "url": "https://www.facebook.com/ericlovetokyou/posts/pfbid0RCURwoSnyMJ3u9gem1nRP68N3DnBrvReqP4ML2MEAPhi6vQGvMWccRx5dou59GmNl",
                 "imgs": ["img/picks/20261222-coffee-tengoku-1.svg", "img/picks/20261222-coffee-tengoku-2.svg"]
@@ -1055,7 +1055,7 @@ window.PICKS = {
                   "when": "約 9:00–15:30，週三・週四休（來源不一，出發前再核對）；1/20 是週三，可能公休要先確認",
                   "price": "起司吐司約 ¥1,000、豬排三明治約 ¥1,200–1,500、咖啡約 ¥450（評論價，出發前再核對）；只收現金",
                   "transport": "上野搭銀座線到淺草約 10 分鐘，步行約 5 分鐘",
-                  "fit": "1/20 淺草日順路（但可能週三公休，備案性質）；或改天經過淺草時",
+                  "fit": "1/22 淺草日順路（但可能週五公休，備案性質）；或改天經過淺草時",
                   "note": "夫妻經營、出餐慢，評論常見等 30–90 分鐘，起司吐司一組限點一份；趕時間不適合，Tabelog 評分未查證。",
                   "url": "https://www.threads.com/@xuqingqing607/post/DhC9SfakREB",
                   "imgs": ["img/picks/20261221-ginza-brazil-1.svg", "img/picks/20261221-ginza-brazil-2.svg"]
@@ -1144,7 +1144,7 @@ window.PICKS = {
           when: "10:00–17:00、無定休（查證來源，出發前再核對）",
           price: "抹茶可麗餅約 ¥1,300、焙茶款約 ¥1,400（查證價）",
           transport: "上野搭銀座線到淺草約 10 分鐘，淺草寺西側步行即達",
-          fit: "1/20 淺草日下午順路加站（與已排抹茶擇一或分食）",
+          fit: "1/22 淺草日下午順路加站（與已排抹茶擇一或分食）",
           note: "Tabelog 店家頁未查到；現點現做、尖峰要等，17:00 就關門不要太晚去。",
           url: "https://www.threads.com/@fattsai/post/Dg2dI_yGL9l",
           imgs: ["img/picks/20261220-kamon-no-kaori-1.svg", "img/picks/20261220-kamon-no-kaori-2.svg"]
@@ -1285,7 +1285,7 @@ window.PICKS = {
           when: "約 9:30–18:30（來源略有出入，出發前再核對）",
           price: "栗蒸羊羹包裝約 ¥1,400；銅鑼燒 6 入約 ¥2,020、9 入約 ¥2,830（貼文照片價）",
           transport: "上野搭銀座線到淺草約 10 分鐘，雷門旁步行 1 分鐘",
-          fit: "1/20 淺草日順路",
+          fit: "1/22 淺草日順路",
           note: "Tabelog 店家頁未查到；部分來源寫只收現金，備好現金。",
           url: "https://www.facebook.com/ericlovetokyou/posts/pfbid02ftkHaVaX1uzkhokniyJm8YhpKMsiYLTMzCLDq7JLTDo5dVjtFW1dcubrdnTW4FXEl",
           imgs: ["img/picks/20261218-ryushotei-nishimura-1.svg", "img/picks/20261218-ryushotei-nishimura-2.svg"]
@@ -1329,7 +1329,7 @@ window.PICKS = {
           when: "每日 12:00／15:00／18:00／20:30，每場約 2 小時，需預約",
           price: "一般席 ¥16,000／人（5 人約 ¥80,000），VIP ¥20,000／人（查證價）",
           transport: "上野到淺草約 10–15 分鐘，店在淺草 2-10-12",
-          fit: "1/20 淺草日 18:00 場（會取代當晚晚餐安排）",
+          fit: "1/22 淺草日 18:00 場（會取代當晚晚餐安排）",
           note: "價格是最大門檻；這是表演秀不是正式比賽；觀眾挑戰可自由參加，長輩看秀即可。",
           url: "https://www.facebook.com/funtime.com.tw/posts/pfbid0SPhZbEktNYfzkSAzTnnd6KRzLvwBZENY8DXPjFMo8ZmeU68Et3MypbTnkkxACh8Gl",
           imgs: ["img/picks/20261218-asakusa-sumo-1.svg", "img/picks/20261218-asakusa-sumo-2.svg"]
@@ -1343,7 +1343,7 @@ window.PICKS = {
           when: "2026/11/7–2027/1/31，每日 17:00–22:00（與行程重疊）",
           price: "免費（貼文未提門票）",
           transport: "上野到淺草／押上約 10–20 分鐘",
-          fit: "1/20 淺草日傍晚順路，或任一晚散步",
+          fit: "1/22 淺草日傍晚順路，或任一晚散步",
           note: "戶外夜間較冷，長輩注意保暖；只挑牛嶋神社＋河岸一段走就好，不必全程走完。",
           url: "https://www.threads.com/@linshibi/post/DhElc8RCHO9",
           imgs: ["img/picks/20261218-taketoro-1.svg", "img/picks/20261218-taketoro-2.svg"]
