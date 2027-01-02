@@ -3,8 +3,64 @@
 // source（Facebook/Threads）、why、when（販售期間）、price、transport、fit、note、url（原貼文）、imgs（1~2 張真實照片，img/picks/ 下 SVG）。
 // 內容公開存放，只寫公開資訊，不寫家人私人資料。
 window.PICKS = {
-  updated: "2027-01-01",
+  updated: "2027-01-02",
   days: [
+    {
+      "date": "2027-01-02",
+      "items": [
+        {
+                "cat": "好買",
+                "tag": "日本限定",
+                "title": "芋乃実「福」最中（鯛魚造型地瓜最中，東京車站）",
+                "area": "グランスタ東京 B1 丸之內側（閘門內）",
+                "source": "Facebook",
+                "why": "鯛魚造型寓意吉祥，內餡德島鳴門金時地瓜，單個¥216便宜好分送；出自2027東京車站伴手禮16選整理。台灣價未查證、不宣稱超值。",
+                "when": "常設販售",
+                "price": "1個¥216（貼文價）",
+                "transport": "1/23東京車站日順路；閘門內需刷票進站或買¥160入場券",
+                "fit": "1/23東京車站日伴手禮",
+                "note": "站內店家通常不免稅；最中易碎、放行李上層，常溫保存，賞味期限未查證、購買時看包裝。",
+                "url": "https://facebook.com/61556537236568/posts/pfbid0LdydEaq4cJj12ABoCcZqY7UWV9gp2yzA28BZ91WSPTHhS1f43f3RebCTPwiuzxckl/",
+                "imgs": [
+                        "img/picks/20270102-imonomi-1.svg"
+                ]
+        },
+        {
+                "cat": "好買",
+                "tag": "必買",
+                "title": "DAISO 2026人氣TOP10（三麗鷗洗衣網、站立飯匙等）",
+                "area": "DAISO各分店（淺草ROX、上野一帶順路）",
+                "source": "Facebook",
+                "why": "影片整理10樣：三麗鷗造型洗衣網、濕紙巾蓋、站立飯匙、粉撲清潔劑、去油濕巾等生活小物，輕巧便宜、適合自用與小禮物。",
+                "when": "常設販售，庫存依分店",
+                "price": "多數¥110起，造型洗衣網約¥220–330（照片標價）",
+                "transport": "淺草ROX店與3COINS同棟順路；住宿周邊也有分店",
+                "fit": "1/20採買日或淺草日順路",
+                "note": "原貼文為WAmazing推廣（PR）；台灣價未逐項查證、不宣稱超值；大創通常不免稅。體積小、行李負擔低。",
+                "url": "https://facebook.com/reel/2289992485273590/",
+                "imgs": [
+                        "img/picks/20270102-daiso-top10-1.svg"
+                ]
+        },
+        {
+                "cat": "好買",
+                "tag": "日本限定",
+                "title": "LAWSON「ローソンでいちご狩り」草莓季（1/5起全11品）",
+                "area": "日本LAWSON",
+                "source": "Threads",
+                "why": "Uchi Café草莓甜點5品＋麵包零食6品，含草莓牛奶塔、草莓奶油三明治；草莓季正對時，宵夜嚐鮮。日文貼文。",
+                "when": "2027/1/5起陸續上市，期間限定；Premium草莓蛋糕捲僅1/5–1/6入荷、這趟買不到",
+                "price": "草莓塔等價格未查證（官方頁再確認）",
+                "transport": "住宿周邊LAWSON步行可達",
+                "fit": "任一天回飯店前宵夜；1/20熟悉環境日先看還剩哪些品項",
+                "note": "1月中下旬可能部分品項已下架，看到再買、不要專程找；需冷藏、當天吃完，不能帶回台灣。",
+                "url": "https://www.threads.com/@koichi6543/post/DhsP7FgD-iR",
+                "imgs": [
+                        "img/picks/20270102-lawson-ichigo-1.svg"
+                ]
+        }
+]
+    },
     {
               "date": "2027-01-01",
               "items": [
