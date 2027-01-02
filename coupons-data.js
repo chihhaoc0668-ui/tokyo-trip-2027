@@ -81,7 +81,7 @@ window.COUPONS = {
       branches: "LABI／ヤマダ電機適用分店，以券頁為準",
       expiry: "以 LikeJapan 券頁為準，出發前核對",
       how: "結帳前出示券面條碼，須連網即時開啟，帶護照",
-      note: "ヨドバシ池袋與 mont-bell 無 LikeJapan 券，別白找。",
+      note: "mont-bell 無 LikeJapan 券，別白找。",
       url: "https://app.likejapan.com/zh-tw/coupon/labi-yamada-7percent-coupon"
     },
     {

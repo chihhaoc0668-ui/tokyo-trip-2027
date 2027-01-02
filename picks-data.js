@@ -134,7 +134,7 @@ window.PICKS = {
                                   "when": "Richart 7大刷權益至2027/12/31；uniopen新權益至2027/6/30",
                                   "price": "—",
                                   "transport": "—",
-                                  "fit": "每天可用：LAWSON買必吃焙茶霜淇淋、1/20池袋ヨドバシ以外的BicCamera採買時切Pay著刷＋台新Pay+；其餘消費維持玩旅刷",
+                                  "fit": "每天可用：LAWSON買必吃焙茶霜淇淋、1/20池袋若順路BicCamera採買時切Pay著刷＋台新Pay+；其餘消費維持玩旅刷",
                                   "note": "切換方案生效時點與台新Pay+在日本的實際可用店鋪，出發前查台新官網確認；切換來回是否影響玩旅刷回饋認列未查證。留言另提醒永豐JCB宣傳10%實際約8.5%且需季末搶登錄。",
                                   "url": "https://facebook.com/100044456585391/posts/pfbid0gpAP7hXzQjtwSJQJeNCow8bfoR7fisWrxj4RXwGPTDw2YeWxcaBVkcGP4ExHsfDbl/",
                                   "imgs": [
